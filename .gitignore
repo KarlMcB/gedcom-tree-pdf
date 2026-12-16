@@ -1,0 +1,10 @@
+# local tooling and scratch output
+.claude/
+out/
+dist/
+node_modules/
+.DS_Store
+*.log
+# PDFs/SVGs you generate while testing
+*.pdf
+*.svg

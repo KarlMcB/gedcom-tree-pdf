@@ -1,0 +1,3123 @@
+0 HEAD
+1 SOUR SAMPLE-GEN
+2 NAME Sample Ancestry Generator
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @U1@
+0 @U1@ SUBM
+1 NAME Test User
+0 @I1@ INDI
+1 NAME Alexandra Marie /Thompson/
+2 GIVN Alexandra Marie
+2 SURN Thompson
+1 SEX F
+1 BIRT
+2 DATE 14 JUN 1976
+2 PLAC Columbus, Franklin, Ohio, USA
+1 FAMC @F1@
+1 FAMC @F92@
+2 PEDI step
+1 FAMS @F91@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF1
+0 @I2@ INDI
+1 NAME Eugene Franklin /Thompson/
+2 GIVN Eugene Franklin
+2 SURN Thompson
+1 SEX M
+1 BIRT
+2 DATE 1945
+2 PLAC , , Ohio, USA
+1 FAMC @F2@
+1 FAMS @F1@
+1 _UID ABCDEF2
+0 @I3@ INDI
+1 NAME Ann Franklin Edward Brigid /Kelly/
+2 NICK Bud
+1 NAME Ann Franklin Edward Brigid /Ferrari/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE JUL 1945
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 FAMC @F57@
+1 FAMS @F1@
+1 FAMS @F92@
+1 _UID ABCDEF3
+0 @I4@ INDI
+1 NAME Michael /Thompson/
+1 SEX M
+1 BIRT
+2 DATE JAN 1910
+2 PLAC Hamburg, Germany
+1 DEAT
+2 PLAC Hamburg, Germany
+1 FAMC @F3@
+1 FAMS @F2@
+1 _UID ABCDEF4
+0 @I5@ INDI
+1 NAME Åsa Lynn /Bell/
+2 GIVN Åsa Lynn
+2 SURN Bell
+1 SEX F
+1 BIRT
+2 DATE JAN 1915
+2 PLAC Richmond, Henrico, Virginia, USA
+1 DEAT
+2 DATE DEC 2005
+1 FAMC @F35@
+1 FAMS @F2@
+1 _UID ABCDEF5
+0 @I6@ INDI
+1 NAME Antonio Allen /Thompson/
+2 GIVN Antonio Allen
+2 SURN Thompson
+1 SEX M
+1 BIRT
+2 DATE ABT 1871
+2 PLAC Cardiff, Glamorgan, Wales
+1 DEAT
+2 DATE 19 FEB 1920
+2 PLAC Wheeling, , West Virginia, USA
+1 FAMC @F4@
+1 FAMS @F3@
+1 _UID ABCDEF6
+0 @I7@ INDI
+1 NAME Ann /Smith/
+1 SEX F
+1 BIRT
+2 DATE MAR 1885
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT
+2 DATE APR 1968
+1 FAMC @F19@
+1 FAMS @F3@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF7
+0 @I8@ INDI
+1 NAME Johann May /Thompson/
+2 NICK Sis
+1 SEX M
+1 BIRT
+2 DATE 6 FEB 1841
+1 DEAT
+2 DATE ABT 1880
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 FAMC @F5@
+1 FAMS @F4@
+1 _UID ABCDEF8
+0 @I9@ INDI
+1 NAME Eliza Rose /Collins/
+1 SEX F
+1 DEAT
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMC @F9@
+1 FAMS @F4@
+1 _UID ABCDEF9
+0 @I10@ INDI
+1 NAME Antonio Magdalena Arthur /Thompson/
+2 GIVN Antonio Magdalena Arthur
+2 SURN Thompson
+1 SEX M
+1 BIRT
+2 DATE 14 SEP 1809
+1 DEAT
+2 DATE AUG 1848
+1 FAMC @F6@
+1 FAMS @F5@
+1 _UID ABCDEF10
+0 @I11@ INDI
+1 NAME Åsa /Scott/
+1 SEX F
+1 BIRT
+2 DATE 16 MAR 1820
+2 PLAC Edinburgh, Midlothian, Scotland
+1 DEAT
+2 DATE 23 AUG 1866
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMC @F7@
+1 FAMS @F5@
+1 _UID ABCDEF11
+0 @I12@ INDI
+1 NAME Patrick /Thompson/
+1 SEX M
+1 BIRT
+2 DATE ABT 1783
+2 PLAC Bergen, Hordaland, Norway
+1 DEAT
+2 DATE SEP 1863
+2 PLAC Edinburgh, Midlothian, Scotland
+1 FAMS @F6@
+1 _UID ABCDEF12
+0 @I13@ INDI
+1 NAME Mildred /Becker/
+1 SEX F
+1 BIRT
+2 DATE 26 NOV 1778
+2 PLAC Napoli, Campania, Italy
+1 DEAT
+2 DATE 2 MAR 1856
+2 PLAC Hamburg, Germany
+1 FAMS @F6@
+1 _UID ABCDEF13
+0 @I14@ INDI
+1 NAME Charles /Scott/
+1 SEX M
+1 BIRT
+2 DATE JUL 1790
+2 PLAC Columbus, Franklin, Ohio, USA
+1 DEAT
+2 DATE 21 APR 1868
+2 PLAC Stuttgart, Württemberg, Germany
+1 FAMS @F7@
+1 _UID ABCDEF14
+0 @I15@ INDI
+1 NAME Maria Henry /Anderson/
+2 GIVN Maria Henry
+2 SURN Anderson
+1 SEX F
+1 BIRT
+2 DATE 22 MAY 1793
+2 PLAC Dublin, County Dublin, Ireland
+1 DEAT Y
+1 FAMC @F8@
+1 FAMS @F7@
+1 _UID ABCDEF15
+0 @I16@ INDI
+1 NAME Albert /Anderson/
+1 SEX M
+1 BIRT
+2 DATE JAN 1764
+2 PLAC Cork, County Cork, Ireland
+1 DEAT
+2 DATE AFT 1815
+2 PLAC Kraków, Małopolskie, Poland
+1 FAMS @F8@
+1 _UID ABCDEF16
+0 @I17@ INDI
+1 NAME Giulia /Murphy/
+1 SEX F
+1 BIRT
+2 DATE BET 1767 AND 1771
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT
+2 PLAC Edinburgh, Midlothian, Scotland
+1 FAMS @F8@
+1 _UID ABCDEF17
+0 @I18@ INDI
+1 NAME James Henry /Collins/
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1813
+2 PLAC Hamburg, Germany
+1 DEAT
+2 DATE 15 FEB 1864
+2 PLAC Columbus, Franklin, Ohio, USA
+1 FAMC @F10@
+1 FAMS @F9@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF18
+0 @I19@ INDI
+1 NAME Margaret /Hansen/
+1 SEX F
+1 BIRT
+2 DATE 3 NOV 1817
+2 PLAC Dallas, Dallas, Texas, USA
+1 DEAT Y
+1 FAMC @F14@
+1 FAMS @F9@
+1 _UID ABCDEF19
+0 @I20@ INDI
+1 NAME Patrick James /Collins/
+1 SEX M
+1 BIRT
+2 DATE 4 JUN 1784
+2 PLAC Bergen, Hordaland, Norway
+1 DEAT
+2 DATE 21 MAR 1846
+1 FAMC @F11@
+1 FAMS @F10@
+1 _UID ABCDEF20
+0 @I22@ INDI
+1 NAME Patrick Rose /Collins/
+2 GIVN Patrick Rose
+2 SURN Collins
+1 SEX M
+1 BIRT
+2 DATE AFT 1758
+2 PLAC Cardiff, Glamorgan, Wales
+1 DEAT Y
+1 FAMC @F12@
+2 PEDI adopted
+1 FAMS @F11@
+1 _UID ABCDEF22
+0 @I23@ INDI
+1 NAME Susannah Ann /King/
+2 GIVN Susannah Ann
+2 SURN King
+1 SEX F
+1 BIRT
+2 DATE BET 1752 AND 1756
+2 PLAC Dallas, Dallas, Texas, USA
+1 DEAT
+2 DATE 16 NOV 1819
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMC @F13@
+1 FAMS @F11@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF23
+0 @I24@ INDI
+1 NAME Harold /Collins/
+1 SEX M
+1 BIRT
+2 DATE 26 FEB 1734
+1 DEAT
+2 DATE 15 MAR 1820
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 FAMS @F12@
+1 _UID ABCDEF24
+0 @I25@ INDI
+1 NAME Zofia Henry /Nelson/
+2 GIVN Zofia Henry
+2 SURN Nelson
+1 SEX F
+1 BIRT
+2 DATE 27 APR 1736
+2 PLAC Hamburg, Germany
+1 DEAT
+2 DATE EST 1812
+2 PLAC , , Ohio, USA
+1 FAMS @F12@
+1 _UID ABCDEF25
+0 @I26@ INDI
+1 NAME Henry /King/
+1 NAME Henry /Davis/
+2 TYPE married
+1 SEX M
+1 BIRT
+2 DATE 1 DEC 1719
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 DEAT
+2 DATE ABT 1772
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 FAMS @F13@
+1 _UID ABCDEF26
+0 @I27@ INDI
+1 NAME Helena /Thompson/
+1 SEX F
+1 BIRT
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 DEAT
+2 DATE BEF 1804
+1 FAMS @F13@
+1 _UID ABCDEF27
+0 @I28@ INDI
+1 NAME Jean Marie /Hansen/
+1 SEX M
+1 BIRT
+2 DATE 25 JAN 1794
+2 PLAC , , Ohio, USA
+1 DEAT
+2 DATE 24 NOV 1847
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 FAMC @F15@
+2 PEDI adopted
+1 FAMS @F14@
+1 _UID ABCDEF28
+0 @I29@ INDI
+1 NAME Karin /Schmidt/
+1 SEX F
+1 BIRT
+2 DATE 20 OCT 1789
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 DEAT
+2 DATE ABT 1849
+2 PLAC Kraków, Małopolskie, Poland
+1 FAMC @F17@
+1 FAMS @F14@
+1 _UID ABCDEF29
+0 @I31@ INDI
+1 NAME Emma /Carter/
+1 SEX F
+1 BIRT
+2 DATE 4 DEC 1767
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 DEAT
+2 DATE 15 MAR 1825
+1 FAMC @F16@
+1 FAMS @F15@
+1 _UID ABCDEF31
+0 @I32@ INDI
+1 NAME Giuseppe /Carter/
+1 SEX M
+1 BIRT
+2 DATE 2 NOV 1737
+1 DEAT
+2 DATE EST 1793
+1 FAMS @F16@
+1 _UID ABCDEF32
+0 @I33@ INDI
+1 NAME Giulia /Reed/
+1 SEX F
+1 BIRT
+2 DATE 1 JUN 1743
+2 PLAC Wheeling, , West Virginia, USA
+1 DEAT
+2 DATE SEP 1796
+1 FAMS @F16@
+1 _UID ABCDEF33
+0 @I34@ INDI
+1 NAME Samuel /Schmidt/
+1 SEX M
+1 BIRT
+2 DATE 17 AUG 1762
+2 PLAC Wheeling, , West Virginia, USA
+1 DEAT
+2 DATE 6 MAR 1813
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 FAMS @F17@
+1 _UID ABCDEF34
+0 @I35@ INDI
+1 NAME Giulia Franklin /Gallagher/
+1 SEX F
+1 BIRT
+2 DATE 24 JAN 1764
+2 PLAC Leeds, Yorkshire, England
+1 DEAT
+2 PLAC Napoli, Campania, Italy
+1 FAMC @F18@
+1 FAMS @F17@
+1 _UID ABCDEF35
+0 @I36@ INDI
+1 NAME James /Gallagher/
+1 SEX M
+1 BIRT
+2 DATE MAR 1733
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT
+2 DATE SEP 1819
+1 FAMS @F18@
+1 _UID ABCDEF36
+0 @I37@ INDI
+1 NAME Edna Marie /Adams/
+1 SEX F
+1 BIRT
+2 DATE EST 1732
+2 PLAC Portland, Multnomah, Oregon, USA
+1 DEAT
+2 PLAC Wheeling, , West Virginia, USA
+1 FAMS @F18@
+1 _UID ABCDEF37
+0 @I38@ INDI
+1 NAME Heinrich Jean Henry Michael /Smith/
+2 GIVN Heinrich Jean Henry Michael
+2 SURN Smith
+1 SEX M
+1 BIRT
+2 DATE ABT 1857
+2 PLAC London, Middlesex, England
+1 DEAT
+2 DATE AUG 1895
+2 PLAC München, Bayern, Germany
+1 FAMC @F20@
+1 FAMS @F19@
+1 _UID ABCDEF38
+0 @I39@ INDI
+1 NAME Ann Alexander /Martin/
+1 SEX F
+1 BIRT
+2 DATE 3 JAN 1860
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT
+2 DATE BET 1901 AND 1905
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 FAMC @F26@
+1 FAMS @F19@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF39
+0 @I40@ INDI
+1 NAME Donald /Smith/
+1 SEX M
+1 BIRT
+2 DATE 17 JUN 1821
+2 PLAC Columbus, Franklin, Ohio, USA
+1 DEAT
+2 DATE MAY 1863
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMC @F21@
+1 FAMS @F20@
+1 _UID ABCDEF40
+0 @I41@ INDI
+1 NAME Ida Lee Louise Florence /Olsen/
+2 GIVN Ida Lee Louise Florence
+2 SURN Olsen
+1 SEX F
+1 BIRT
+2 DATE 5 JUN 1826
+2 PLAC Leeds, Yorkshire, England
+1 DEAT
+2 DATE 3 NOV 1894
+1 FAMC @F24@
+1 FAMS @F20@
+1 _UID ABCDEF41
+0 @I42@ INDI
+1 NAME Harold /Smith/
+1 SEX M
+1 BIRT
+2 DATE AFT 1785
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 DEAT
+2 DATE MAR 1867
+2 PLAC Cardiff, Glamorgan, Wales
+1 FAMS @F21@
+1 _UID ABCDEF42
+0 @I43@ INDI
+1 NAME Ann Marie /Sullivan/
+1 SEX F
+1 BIRT
+2 PLAC Göteborg, Västra Götaland, Sweden
+1 DEAT
+2 DATE 11 FEB 1824
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMC @F22@
+1 FAMS @F21@
+1 _UID ABCDEF43
+0 @I44@ INDI
+1 NAME Ludwig Ann /Sullivan/
+2 GIVN Ludwig Ann
+2 SURN Sullivan
+1 SEX M
+1 BIRT
+2 DATE DEC 1756
+2 PLAC München, Bayern, Germany
+1 DEAT
+2 PLAC Bergen, Hordaland, Norway
+1 FAMS @F22@
+1 _UID ABCDEF44
+0 @I45@ INDI
+1 NAME Katharina Lee /Turner/
+2 GIVN Katharina Lee
+2 SURN Turner
+1 SEX F
+1 BIRT
+2 DATE FEB 1761
+2 PLAC Cork, County Cork, Ireland
+1 DEAT
+2 DATE AUG 1807
+1 FAMC @F23@
+2 PEDI adopted
+1 FAMS @F22@
+1 _UID ABCDEF45
+0 @I46@ INDI
+1 NAME Robert /Turner/
+1 SEX M
+1 BIRT
+2 PLAC Dublin, County Dublin, Ireland
+1 DEAT Y
+1 FAMS @F23@
+1 _UID ABCDEF46
+0 @I47@ INDI
+1 NAME Bertha Edward /MacDonald/
+2 GIVN Bertha Edward
+2 SURN MacDonald
+1 SEX F
+1 BIRT
+2 DATE DEC 1740
+2 PLAC Rouen, Normandie, France
+1 DEAT
+2 DATE AUG 1807
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMS @F23@
+1 _UID ABCDEF47
+0 @I48@ INDI
+1 NAME Carl Lee /Olsen/
+1 SEX M
+1 BIRT
+2 DATE AFT 1802
+2 PLAC Dallas, Dallas, Texas, USA
+1 DEAT
+2 DATE 1878
+2 PLAC Cork, County Cork, Ireland
+1 FAMS @F24@
+1 _UID ABCDEF48
+0 @I49@ INDI
+1 NAME Charlotte /Wagner/
+1 SEX F
+1 BIRT
+2 DATE 14 JUN 1796
+2 PLAC Galway, County Galway, Ireland
+1 DEAT
+2 DATE 7 MAY 1860
+1 FAMC @F25@
+1 FAMS @F24@
+1 _UID ABCDEF49
+0 @I50@ INDI
+1 NAME Raymond Wilhelmina James Walter /Wagner/
+1 SEX M
+1 BIRT
+2 DATE 20 FEB 1770
+2 PLAC Napoli, Campania, Italy
+1 DEAT
+2 DATE AFT 1801
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMS @F25@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF50
+0 @I51@ INDI
+1 NAME Brigid Alexander /Schneider/
+1 SEX F
+1 BIRT
+2 DATE ABT 1765
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 DEAT
+2 DATE 17 MAR 1825
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMS @F25@
+1 _UID ABCDEF51
+0 @I52@ INDI
+1 NAME Duncan /Martin/
+1 SEX M
+1 BIRT
+2 DATE 8 APR 1825
+2 PLAC München, Bayern, Germany
+1 DEAT
+2 DATE OCT 1906
+2 PLAC Rouen, Normandie, France
+1 FAMC @F27@
+1 FAMS @F26@
+1 _UID ABCDEF52
+0 @I53@ INDI
+1 NAME Agnes /Baker/
+1 SEX F
+1 BIRT
+2 DATE EST 1833
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 DEAT
+2 DATE 14 MAY 1909
+2 PLAC München, Bayern, Germany
+1 FAMC @F31@
+1 FAMS @F26@
+1 _UID ABCDEF53
+0 @I54@ INDI
+1 NAME Arthur /Martin/
+2 NICK Sis
+1 SEX M
+1 DEAT
+2 DATE 18 JAN 1935
+2 PLAC Columbus, Franklin, Ohio, USA
+1 FAMC @F26@
+1 _UID ABCDEF54
+0 @I55@ INDI
+1 NAME Charlotte James /Martin/
+2 GIVN Charlotte James
+2 SURN Martin
+1 SEX F
+1 BIRT
+2 DATE 18 AUG 1854
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 FAMC @F26@
+1 _UID ABCDEF55
+0 @I56@ INDI
+1 NAME Hannah Wilhelmina /Martin/
+1 SEX F
+1 BIRT
+2 DATE 8 MAR 1863
+1 DEAT
+2 PLAC Leeds, Yorkshire, England
+1 FAMC @F26@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF56
+0 @I57@ INDI
+1 NAME Eugene Magdalena /Martin/
+2 GIVN Eugene Magdalena
+2 SURN Martin
+1 SEX M
+1 BIRT
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 DEAT
+2 DATE 11 DEC 1869
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 FAMS @F27@
+1 _UID ABCDEF57
+0 @I58@ INDI
+1 NAME Ruth Marie /Hoffmann/
+2 GIVN Ruth Marie
+2 SURN Hoffmann
+1 SEX F
+1 BIRT
+2 DATE 17 DEC 1795
+2 PLAC Portland, Multnomah, Oregon, USA
+1 DEAT
+2 DATE ABT 1876
+2 PLAC Göteborg, Västra Götaland, Sweden
+1 FAMC @F28@
+1 FAMS @F27@
+1 _UID ABCDEF58
+0 @I59@ INDI
+1 NAME Samuel Jean /Hoffmann/
+1 SEX M
+1 BIRT
+2 DATE (about the time of the harvest 1759)
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 DEAT
+2 DATE EST 1794
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 FAMC @F29@
+1 FAMS @F28@
+1 _UID ABCDEF59
+0 @I60@ INDI
+1 NAME Catherine /Lefèvre/
+1 SEX F
+1 BIRT
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT
+2 DATE 25 JAN 1811
+2 PLAC Hamburg, Germany
+1 FAMC @F30@
+1 FAMS @F28@
+1 _UID ABCDEF60
+0 @I61@ INDI
+1 NAME Friedrich /Hoffmann/
+1 SEX M
+1 BIRT
+2 DATE 18 MAR 1725
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 DEAT Y
+1 FAMS @F29@
+1 _UID ABCDEF61
+0 @I62@ INDI
+1 NAME Nora /Sullivan/
+1 SEX F
+1 BIRT
+2 DATE 8 JUL 1727
+2 PLAC Bergen, Hordaland, Norway
+1 DEAT
+2 DATE 20 MAY 1805
+2 PLAC Bergen, Hordaland, Norway
+1 FAMS @F29@
+1 _UID ABCDEF62
+0 @I63@ INDI
+1 NAME Eoin Wilhelmina /Lefèvre/
+2 GIVN Eoin Wilhelmina
+2 SURN Lefèvre
+1 SEX M
+1 BIRT
+2 DATE ABT 1737
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 DEAT
+2 DATE 28 DEC 1811
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMS @F30@
+1 _UID ABCDEF63
+0 @I64@ INDI
+1 NAME Bertha Joseph /Dubois/
+1 SEX F
+1 BIRT
+2 DATE BET 1739 AND 1743
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 DEAT
+2 DATE 18 JUL 1819
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMS @F30@
+1 _UID ABCDEF64
+0 @I65@ INDI
+1 NAME Albert /Baker/
+1 SEX M
+1 BIRT
+2 DATE JUL 1796
+2 PLAC Hamburg, Germany
+1 DEAT
+2 DATE 14 MAR 1836
+1 FAMS @F31@
+1 _UID ABCDEF65
+0 @I66@ INDI
+1 NAME Katharina /Cook/
+1 SEX F
+1 BIRT
+2 DATE JAN 1810
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 DEAT
+2 DATE 17 DEC 1878
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 FAMC @F32@
+1 FAMS @F31@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF66
+0 @I67@ INDI
+1 NAME James Franklin Patrick /Cook/
+2 GIVN James Franklin Patrick
+2 SURN Cook
+1 SEX M
+1 BIRT
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 DEAT
+2 DATE 19 JUN 1813
+1 FAMC @F33@
+1 FAMS @F32@
+1 _UID ABCDEF67
+0 @I68@ INDI
+1 NAME Katharina /Taylor/
+1 SEX F
+1 BIRT
+2 DATE 11 OCT 1784
+2 PLAC Göteborg, Västra Götaland, Sweden
+1 DEAT Y
+1 FAMC @F34@
+1 FAMS @F32@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF68
+0 @I69@ INDI
+1 NAME Kenneth Louise Joseph Lars /Cook/
+2 GIVN Kenneth Louise Joseph Lars
+2 SURN Cook
+1 SEX M
+1 BIRT
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 DEAT
+2 DATE 26 MAY 1787
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMS @F33@
+1 _UID ABCDEF69
+0 @I70@ INDI
+1 NAME Bertha Louise /Johnson/
+1 SEX F
+1 BIRT
+2 DATE 25 OCT 1745
+2 PLAC Galway, County Galway, Ireland
+1 DEAT
+2 DATE 23 DEC 1777
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 FAMS @F33@
+1 _UID ABCDEF70
+0 @I71@ INDI
+1 NAME Anders /Taylor/
+1 SEX M
+1 BIRT
+2 DATE 14 APR 1751
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 DEAT
+2 DATE DEC 1834
+2 PLAC Rouen, Normandie, France
+1 FAMS @F34@
+1 _UID ABCDEF71
+0 @I72@ INDI
+1 NAME Karin Joseph /Brown/
+2 GIVN Karin Joseph
+2 SURN Brown
+1 SEX F
+1 BIRT
+2 DATE 5 AUG 1760
+2 PLAC Edinburgh, Midlothian, Scotland
+1 DEAT
+2 DATE JUL 1829
+1 FAMS @F34@
+1 _UID ABCDEF72
+0 @I73@ INDI
+1 NAME Józef Allen /Bell/
+2 GIVN Józef Allen
+2 SURN Bell
+1 SEX M
+1 BIRT
+2 DATE 1876
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 DEAT
+2 PLAC Richmond, Henrico, Virginia, USA
+1 FAMC @F36@
+1 FAMS @F35@
+1 _UID ABCDEF73
+0 @I74@ INDI
+1 NAME Elizabeth /Hoffmann/
+1 SEX F
+1 CHR
+2 DATE 1882
+1 DEAT
+2 DATE (about the time of the harvest 1955)
+2 PLAC Cork, County Cork, Ireland
+1 FAMC @F46@
+1 FAMS @F35@
+1 _UID ABCDEF74
+0 @I75@ INDI
+1 NAME Eugene Alexander Donald /Bell/
+2 GIVN Eugene Alexander Donald
+2 SURN Bell
+1 SEX M
+1 BIRT
+2 DATE 17 FEB 1854
+2 PLAC Edinburgh, Midlothian, Scotland
+1 DEAT
+2 DATE 14 MAR 1920
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 FAMC @F37@
+1 FAMS @F36@
+1 _UID ABCDEF75
+0 @I76@ INDI
+1 NAME Edna /Nelson/
+1 SEX F
+1 BIRT
+2 DATE 5 JUL 1846
+2 PLAC Leeds, Yorkshire, England
+1 DEAT Y
+1 FAMC @F45@
+1 FAMS @F36@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF76
+0 @I77@ INDI
+1 NAME Edward /Bell/
+1 SEX M
+1 BIRT
+2 DATE JUN 1827
+2 PLAC Galway, County Galway, Ireland
+1 DEAT
+2 DATE 21 APR 1866
+2 PLAC Galway, County Galway, Ireland
+1 FAMC @F38@
+1 FAMS @F37@
+1 _UID ABCDEF77
+0 @I78@ INDI
+1 NAME Catherine /MacDonald/
+1 SEX F
+1 BIRT
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 DEAT
+2 DATE 27 APR 1904
+2 PLAC Kraków, Małopolskie, Poland
+1 FAMC @F42@
+1 FAMS @F37@
+1 _UID ABCDEF78
+0 @I79@ INDI
+1 NAME Elmer May /Bell/
+1 SEX M
+1 BIRT
+2 DATE SEP 1798
+2 PLAC Salem, Essex, Massachusetts, USA
+1 DEAT
+2 DATE JUN 1843
+2 PLAC Columbus, Franklin, Ohio, USA
+1 FAMC @F39@
+1 FAMS @F38@
+1 _UID ABCDEF79
+0 @I80@ INDI
+1 NAME Helen /Thomas/
+2 NICK Red
+1 SEX F
+1 BIRT
+2 DATE 17 APR 1794
+1 DEAT
+2 DATE MAY 1867
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMC @F41@
+1 FAMS @F38@
+1 _UID ABCDEF80
+0 @I81@ INDI
+1 NAME Michael /Bell/
+1 SEX M
+1 BIRT
+2 PLAC Dublin, County Dublin, Ireland
+1 DEAT
+2 DATE JUN 1840
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 FAMS @F39@
+1 _UID ABCDEF81
+0 @I82@ INDI
+1 NAME Charlotte Marie /Bailey/
+1 SEX F
+1 BIRT
+2 DATE AFT 1775
+2 PLAC Salem, Essex, Massachusetts, USA
+1 DEAT
+2 DATE 11 DEC 1827
+2 PLAC Bergen, Hordaland, Norway
+1 FAMC @F40@
+1 FAMS @F39@
+1 _UID ABCDEF82
+0 @I83@ INDI
+1 NAME John /Bailey/
+1 SEX M
+1 BIRT
+2 DATE EST 1752
+2 PLAC Dublin, County Dublin, Ireland
+1 DEAT
+2 DATE 22 MAY 1830
+2 PLAC Bergen, Hordaland, Norway
+1 FAMS @F40@
+1 _UID ABCDEF83
+0 @I84@ INDI
+1 NAME Catherine /Richter/
+1 SEX F
+1 BIRT
+2 DATE BET 1748 AND 1752
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 DEAT
+2 DATE 15 JAN 1797
+2 PLAC Columbus, Franklin, Ohio, USA
+1 FAMS @F40@
+1 _UID ABCDEF84
+0 @I85@ INDI
+1 NAME Dorothy /Bailey/
+1 SEX F
+1 BIRT
+2 DATE (about the time of the harvest 1783)
+1 DEAT
+2 DATE 19 JUN 1848
+1 FAMC @F40@
+1 _UID ABCDEF85
+0 @I86@ INDI
+1 NAME Françoise /Bailey/
+1 SEX F
+1 BIRT
+2 DATE BET 1767 AND 1771
+2 PLAC Hamburg, Germany
+1 DEAT Y
+1 FAMC @F40@
+1 _UID ABCDEF86
+0 @I87@ INDI
+1 NAME Anna /Bailey/
+1 SEX F
+1 BIRT
+2 DATE APR 1774
+2 PLAC Kraków, Małopolskie, Poland
+1 DEAT
+2 DATE 15 JUL 1856
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 FAMC @F40@
+1 _UID ABCDEF87
+0 @I88@ INDI
+1 NAME Zofia /Bailey/
+1 SEX F
+1 BIRT
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 DEAT
+2 DATE BET 1845 AND 1849
+2 PLAC Portland, Multnomah, Oregon, USA
+1 FAMC @F40@
+1 _UID ABCDEF88
+0 @I89@ INDI
+1 NAME Angus Ann /Thomas/
+2 GIVN Angus Ann
+2 SURN Thomas
+1 SEX M
+1 BIRT
+2 DATE 12 FEB 1761
+1 DEAT
+2 DATE 16 SEP 1819
+2 PLAC Stuttgart, Württemberg, Germany
+1 FAMS @F41@
+1 _UID ABCDEF89
+0 @I90@ INDI
+1 NAME Ida Henry /Robinson/
+1 SEX F
+1 BIRT
+2 DATE MAR 1763
+2 PLAC Chicago, Cook, Illinois, USA
+1 DEAT
+2 PLAC Napoli, Campania, Italy
+1 FAMS @F41@
+1 _UID ABCDEF90
+0 @I91@ INDI
+1 NAME Albert Wilhelmina /MacDonald/
+1 SEX M
+1 BIRT
+2 DATE 12 NOV 1804
+1 DEAT
+2 DATE 11 JUN 1889
+2 PLAC Wheeling, , West Virginia, USA
+1 FAMC @F43@
+1 FAMS @F42@
+1 _UID ABCDEF91
+0 @I92@ INDI
+1 NAME Katharina /Stewart/
+1 SEX F
+1 BIRT
+2 DATE 15 NOV 1795
+2 PLAC Rouen, Normandie, France
+1 DEAT
+2 DATE 17 FEB 1879
+1 FAMS @F42@
+1 _UID ABCDEF92
+0 @I93@ INDI
+1 NAME Antonio /MacDonald/
+1 SEX M
+1 BIRT
+2 DATE 22 FEB 1780
+1 DEAT
+2 DATE NOV 1837
+2 PLAC Portland, Multnomah, Oregon, USA
+1 FAMC @F44@
+1 FAMS @F43@
+1 _UID ABCDEF93
+0 @I94@ INDI
+1 NAME Élise /Nowak/
+1 SEX F
+1 BIRT
+2 DATE 16 SEP 1782
+1 DEAT Y
+1 FAMC @F16@
+1 FAMS @F43@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF94
+0 @I95@ INDI
+1 NAME Wilhelm Alexander /MacDonald/
+1 SEX M
+1 CHR
+2 DATE 1756
+1 DEAT
+2 PLAC Napoli, Campania, Italy
+1 FAMS @F44@
+1 _UID ABCDEF95
+0 @I96@ INDI
+1 NAME Charlotte Henry /Zieliński/
+2 GIVN Charlotte Henry
+2 SURN Zieliński
+1 SEX F
+1 BIRT
+2 DATE 7 JUN 1761
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 DEAT
+2 DATE AFT 1810
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMS @F44@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF96
+0 @I97@ INDI
+1 NAME Giuseppe /Nelson/
+1 SEX M
+1 BIRT
+2 DATE 7 MAY 1809
+2 PLAC , , Ohio, USA
+1 DEAT
+2 DATE 11 AUG 1877
+1 FAMC @F10@
+1 FAMS @F45@
+1 _UID ABCDEF97
+0 @I98@ INDI
+1 NAME Gertrude /Moore/
+1 SEX F
+1 BIRT
+2 DATE SEP 1819
+1 DEAT
+2 DATE BEF 1880
+1 FAMS @F45@
+1 _UID ABCDEF98
+0 @I99@ INDI
+1 NAME Ellen Lynn /Nelson/
+1 SEX F
+1 BIRT
+2 DATE BET 1845 AND 1849
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 DEAT
+2 DATE BET 1896 AND 1900
+1 FAMC @F45@
+1 _UID ABCDEF99
+0 @I100@ INDI
+1 NAME Susannah /Nelson/
+1 SEX F
+1 BIRT
+2 DATE AFT 1850
+2 PLAC Dallas, Dallas, Texas, USA
+1 DEAT
+2 DATE 18 APR 1909
+1 FAMC @F45@
+1 _UID ABCDEF100
+0 @I101@ INDI
+1 NAME Joseph Edward /Nelson/
+2 GIVN Joseph Edward
+2 SURN Nelson
+1 SEX M
+1 BIRT
+2 DATE 17 AUG 1839
+2 PLAC Leeds, Yorkshire, England
+1 DEAT Y
+1 FAMC @F45@
+1 _UID ABCDEF101
+0 @I102@ INDI
+1 NAME Gustav /Hoffmann/
+1 SEX M
+1 BIRT
+2 DATE 10 APR 1859
+2 PLAC Wheeling, , West Virginia, USA
+1 DEAT
+2 DATE JUN 1920
+2 PLAC London, Middlesex, England
+1 FAMS @F46@
+1 _UID ABCDEF102
+0 @I103@ INDI
+1 NAME Karin Marie /O'Brien/
+2 GIVN Karin Marie
+2 SURN O'Brien
+1 SEX F
+1 BIRT
+2 DATE 12 MAR 1852
+2 PLAC Cardiff, Glamorgan, Wales
+1 DEAT
+2 DATE APR 1937
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMC @F47@
+1 FAMS @F46@
+1 _UID ABCDEF103
+0 @I104@ INDI
+1 NAME Michael /O'Brien/
+1 SEX M
+1 BIRT
+2 DATE 5 DEC 1824
+2 PLAC Columbus, Franklin, Ohio, USA
+1 DEAT
+2 DATE 27 DEC 1861
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 FAMC @F48@
+1 FAMS @F47@
+1 _UID ABCDEF104
+0 @I105@ INDI
+1 NAME Ingrid /Mitchell/
+1 SEX F
+1 BIRT
+2 DATE 11 SEP 1829
+1 DEAT
+2 DATE 2 JAN 1900
+2 PLAC , , Ohio, USA
+1 FAMC @F53@
+1 FAMS @F47@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF105
+0 @I106@ INDI
+1 NAME Jean /O'Brien/
+1 SEX M
+1 BIRT
+2 DATE AFT 1787
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 DEAT
+2 DATE JAN 1871
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 FAMC @F49@
+1 FAMS @F48@
+1 _UID ABCDEF106
+0 @I107@ INDI
+1 NAME Emma /Thompson/
+1 SEX F
+1 BIRT
+2 DATE JUL 1805
+2 PLAC Edinburgh, Midlothian, Scotland
+1 DEAT
+2 DATE JAN 1863
+1 FAMC @F50@
+1 FAMS @F48@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF107
+0 @I108@ INDI
+1 NAME Donald Wilhelmina /O'Brien/
+1 SEX M
+1 BIRT
+2 DATE 13 JAN 1754
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT
+2 DATE 25 FEB 1824
+2 PLAC Portland, Multnomah, Oregon, USA
+1 FAMS @F49@
+1 _UID ABCDEF108
+0 @I109@ INDI
+1 NAME Catherine /Reed/
+1 SEX F
+1 BIRT
+2 DATE NOV 1762
+2 PLAC Rouen, Normandie, France
+1 DEAT
+2 DATE SEP 1800
+2 PLAC Chicago, Cook, Illinois, USA
+1 FAMS @F49@
+1 _UID ABCDEF109
+0 @I110@ INDI
+1 NAME Ludwig Wilhelmina /Thompson/
+1 SEX M
+1 BIRT
+2 DATE JUL 1778
+1 DEAT
+2 DATE MAY 1852
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMC @F51@
+1 FAMS @F50@
+1 _UID ABCDEF110
+0 @I111@ INDI
+1 NAME Karin Grace /Zieliński/
+2 GIVN Karin Grace
+2 SURN Zieliński
+1 SEX F
+1 BIRT
+2 DATE ABT 1772
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT
+2 DATE 1829
+2 PLAC London, Middlesex, England
+1 FAMC @F52@
+1 FAMS @F50@
+1 _UID ABCDEF111
+0 @I112@ INDI
+1 NAME Wilhelm /Thompson/
+1 SEX M
+1 BIRT
+2 DATE 10 APR 1742
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT
+2 DATE MAR 1793
+1 FAMS @F51@
+1 _UID ABCDEF112
+0 @I113@ INDI
+1 NAME Jane Henry /Roberts/
+1 SEX F
+1 BIRT
+2 PLAC Columbus, Franklin, Ohio, USA
+1 DEAT
+2 DATE AFT 1820
+1 FAMS @F51@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF113
+0 @I114@ INDI
+1 NAME John Edward /Zieliński/
+1 SEX M
+1 BIRT
+2 DATE NOV 1742
+2 PLAC Bergen, Hordaland, Norway
+1 DEAT
+2 DATE BET 1800 AND 1804
+1 FAMS @F52@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF114
+0 @I115@ INDI
+1 NAME Martha /Johansson/
+1 NAME Martha /Morris/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 PLAC , , Ohio, USA
+1 DEAT
+2 DATE JUL 1791
+2 PLAC Bergen, Hordaland, Norway
+1 FAMS @F52@
+1 _UID ABCDEF115
+0 @I116@ INDI
+1 NAME Raymond Henry /Mitchell/
+2 GIVN Raymond Henry
+2 SURN Mitchell
+1 SEX M
+1 BIRT
+2 DATE 19 SEP 1807
+2 PLAC Dublin, County Dublin, Ireland
+1 DEAT
+2 DATE 12 AUG 1868
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 FAMS @F53@
+1 _UID ABCDEF116
+0 @I117@ INDI
+1 NAME Giulia /Edwards/
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1801
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 DEAT
+2 DATE 1 MAY 1848
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 FAMC @F54@
+1 FAMS @F53@
+1 _UID ABCDEF117
+0 @I118@ INDI
+1 NAME Catherine /Mitchell/
+1 SEX F
+1 BIRT
+2 DATE 12 MAR 1827
+2 PLAC Wheeling, , West Virginia, USA
+1 DEAT
+2 DATE 14 OCT 1881
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 FAMC @F53@
+1 _UID ABCDEF118
+0 @I119@ INDI
+1 NAME Stanisław /Mitchell/
+1 SEX M
+1 BIRT
+2 DATE OCT 1835
+2 PLAC Wheeling, , West Virginia, USA
+1 DEAT
+2 DATE 19 MAR 1872
+2 PLAC Hamburg, Germany
+1 FAMC @F53@
+1 _UID ABCDEF119
+0 @I120@ INDI
+1 NAME Antonio /Edwards/
+1 SEX M
+1 BIRT
+2 DATE BEF 1767
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 DEAT
+2 DATE SEP 1819
+2 PLAC Kraków, Małopolskie, Poland
+1 FAMC @F55@
+1 FAMS @F54@
+1 _UID ABCDEF120
+0 @I121@ INDI
+1 NAME Elizabeth /Müller/
+1 SEX F
+1 BIRT
+2 DATE 2 SEP 1781
+2 PLAC Salem, Essex, Massachusetts, USA
+1 DEAT
+2 DATE AFT 1830
+2 PLAC Kraków, Małopolskie, Poland
+1 FAMC @F56@
+1 FAMS @F54@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF121
+0 @I122@ INDI
+1 NAME Clarence /Edwards/
+1 SEX M
+1 BIRT
+2 DATE 12 JUN 1735
+1 DEAT
+2 PLAC , , Ohio, USA
+1 FAMS @F55@
+1 _UID ABCDEF122
+0 @I123@ INDI
+1 NAME Katharina /Roberts/
+1 SEX F
+1 BIRT
+2 DATE EST 1746
+1 DEAT
+2 DATE 16 JUN 1830
+2 PLAC München, Bayern, Germany
+1 FAMS @F55@
+1 _UID ABCDEF123
+0 @I124@ INDI
+1 NAME Józef Ann James /Müller/
+1 SEX M
+1 BIRT
+2 DATE JUL 1748
+2 PLAC Salem, Essex, Massachusetts, USA
+1 DEAT
+2 PLAC Napoli, Campania, Italy
+1 FAMS @F56@
+1 _UID ABCDEF124
+0 @I125@ INDI
+1 NAME Alice Theodore /Becker/
+1 SEX F
+1 BIRT
+2 DATE 8 MAR 1752
+2 PLAC Cardiff, Glamorgan, Wales
+1 DEAT
+2 DATE 12 JUN 1837
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 FAMS @F56@
+1 _UID ABCDEF125
+0 @I126@ INDI
+1 NAME Patrick James /Kelly/
+2 GIVN Patrick James
+2 SURN Kelly
+1 SEX M
+1 BIRT
+2 PLAC Hamburg, Germany
+1 DEAT
+2 PLAC Leeds, Yorkshire, England
+1 FAMC @F58@
+1 FAMS @F57@
+1 _UID ABCDEF126
+0 @I127@ INDI
+1 NAME Maria /Morris/
+1 SEX F
+1 BIRT
+2 DATE 1 DEC 1920
+1 DEAT
+2 DATE 19 SEP 2000
+2 PLAC München, Bayern, Germany
+1 FAMC @F71@
+1 FAMS @F57@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF127
+0 @I128@ INDI
+1 NAME William /Kelly/
+1 SEX M
+1 BIRT
+2 DATE 21 MAR 1891
+2 PLAC Cork, County Cork, Ireland
+1 DEAT
+2 DATE MAR 1960
+2 PLAC Leeds, Yorkshire, England
+1 FAMC @F59@
+1 FAMS @F58@
+1 _UID ABCDEF128
+0 @I129@ INDI
+1 NAME Maria /Dubois/
+1 SEX F
+1 BIRT
+2 PLAC Wheeling, , West Virginia, USA
+1 DEAT
+2 DATE 1932
+2 PLAC Columbus, Franklin, Ohio, USA
+1 FAMC @F65@
+1 FAMS @F58@
+1 _UID ABCDEF129
+0 @I130@ INDI
+1 NAME Harold Louise /Kelly/
+2 NICK Red
+1 SEX M
+1 BIRT
+2 DATE SEP 1865
+1 DEAT
+2 DATE 16 DEC 1903
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 FAMS @F59@
+1 _UID ABCDEF130
+0 @I131@ INDI
+1 NAME Giulia Rose /Sullivan/
+2 GIVN Giulia Rose
+2 SURN Sullivan
+1 SEX F
+1 BIRT
+2 DATE 24 NOV 1870
+2 PLAC Salem, Essex, Massachusetts, USA
+1 DEAT
+2 DATE 20 OCT 1909
+1 FAMC @F60@
+1 FAMS @F59@
+1 _UID ABCDEF131
+0 @I133@ INDI
+1 NAME Ellen /Schneider/
+1 SEX F
+1 BIRT
+2 DATE 7 DEC 1850
+2 PLAC Portland, Multnomah, Oregon, USA
+1 DEAT
+2 DATE 26 MAY 1920
+1 FAMC @F61@
+1 FAMS @F60@
+1 _UID ABCDEF133
+0 @I134@ INDI
+1 NAME Eoin Wilhelmina /Schneider/
+2 NICK Lizzie
+1 SEX M
+1 DEAT
+2 DATE 8 FEB 1904
+1 FAMS @F61@
+1 _UID ABCDEF134
+0 @I135@ INDI
+1 NAME Gertrude /Campbell/
+1 NAME Gertrude /Wright/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 3 MAR 1824
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT
+2 DATE 3 AUG 1873
+2 PLAC Bergen, Hordaland, Norway
+1 FAMC @F62@
+1 FAMS @F61@
+1 _UID ABCDEF135
+0 @I136@ INDI
+1 NAME Józef /Campbell/
+1 SEX M
+1 BIRT
+2 DATE AUG 1798
+2 PLAC Cork, County Cork, Ireland
+1 DEAT
+2 DATE 2 DEC 1833
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMC @F63@
+1 FAMS @F62@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF136
+0 @I137@ INDI
+1 NAME Helen Joseph /Lewis/
+1 SEX F
+1 BIRT
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 DEAT
+2 DATE 13 JAN 1833
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 FAMC @F64@
+1 FAMS @F62@
+1 _UID ABCDEF137
+0 @I138@ INDI
+1 NAME Patrick /Campbell/
+1 SEX M
+1 BIRT
+2 DATE 15 JUN 1761
+2 PLAC Rouen, Normandie, France
+1 DEAT
+2 DATE AUG 1790
+2 PLAC Hamburg, Germany
+1 FAMS @F63@
+1 _UID ABCDEF138
+0 @I139@ INDI
+1 NAME Catherine Grace /Green/
+2 GIVN Catherine Grace
+2 SURN Green
+1 SEX F
+1 BIRT
+2 DATE AUG 1764
+2 PLAC London, Middlesex, England
+1 DEAT
+2 DATE 1 AUG 1829
+2 PLAC Portland, Multnomah, Oregon, USA
+1 FAMS @F63@
+1 _UID ABCDEF139
+0 @I140@ INDI
+1 NAME Stanisław Ann /Lewis/
+1 SEX M
+1 BIRT
+2 DATE ABT 1772
+1 DEAT
+2 DATE 22 MAY 1828
+2 PLAC Cardiff, Glamorgan, Wales
+1 FAMS @F64@
+1 _UID ABCDEF140
+0 @I141@ INDI
+1 NAME Gertrude Joseph /Cooper/
+2 GIVN Gertrude Joseph
+2 SURN Cooper
+1 SEX F
+1 BIRT
+2 DATE MAY 1761
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT
+2 PLAC Kraków, Małopolskie, Poland
+1 FAMS @F64@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF141
+0 @I142@ INDI
+1 NAME Raymond May /Dubois/
+2 GIVN Raymond May
+2 SURN Dubois
+1 SEX M
+1 BIRT
+2 DATE 26 NOV 1867
+2 PLAC Leeds, Yorkshire, England
+1 DEAT
+2 DATE MAY 1952
+2 PLAC Rouen, Normandie, France
+1 FAMS @F65@
+1 _UID ABCDEF142
+0 @I143@ INDI
+1 NAME Agnes Jean /Hansen/
+1 SEX F
+1 BIRT
+2 DATE 22 SEP 1865
+2 PLAC Göteborg, Västra Götaland, Sweden
+1 DEAT
+2 DATE AUG 1937
+2 PLAC Chicago, Cook, Illinois, USA
+1 FAMC @F66@
+1 FAMS @F65@
+1 _UID ABCDEF143
+0 @I144@ INDI
+1 NAME James /Dubois/
+1 SEX M
+1 BIRT
+2 DATE 20 SEP 1886
+2 PLAC Salem, Essex, Massachusetts, USA
+1 DEAT
+2 DATE BEF 1930
+2 PLAC Napoli, Campania, Italy
+1 FAMC @F65@
+1 _UID ABCDEF144
+0 @I145@ INDI
+1 NAME Martha Grace /Dubois/
+1 SEX F
+1 BIRT
+2 DATE JAN 1885
+2 PLAC Cork, County Cork, Ireland
+1 DEAT
+2 DATE ABT 1948
+1 FAMC @F65@
+1 _UID ABCDEF145
+0 @I146@ INDI
+1 NAME Ernest /Hansen/
+1 SEX M
+1 BIRT
+2 DATE 2 MAR 1826
+2 PLAC Richmond, Henrico, Virginia, USA
+1 DEAT
+2 DATE 2 FEB 1881
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 FAMC @F67@
+1 FAMS @F66@
+1 _UID ABCDEF146
+0 @I147@ INDI
+1 NAME Ellen Wilhelmina Louisa /Zieliński/
+2 GIVN Ellen Wilhelmina Louisa
+2 SURN Zieliński
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1841
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 DEAT
+2 DATE 17 APR 1891
+1 FAMS @F66@
+1 _UID ABCDEF147
+0 @I148@ INDI
+1 NAME Anna May /Hansen/
+1 SEX F
+1 BIRT
+2 DATE OCT 1871
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 DEAT
+2 PLAC Stuttgart, Württemberg, Germany
+1 FAMC @F66@
+1 _UID ABCDEF148
+0 @I149@ INDI
+1 NAME John Marie /Hansen/
+1 SEX M
+1 BIRT
+2 DATE JAN 1859
+2 PLAC London, Middlesex, England
+1 DEAT
+2 DATE MAY 1936
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMC @F66@
+1 _UID ABCDEF149
+0 @I150@ INDI
+1 NAME John Marie Jean Michael /Hansen/
+1 SEX M
+1 BIRT
+2 DATE 11 JUN 1861
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 DEAT
+2 DATE MAR 1906
+2 PLAC Wheeling, , West Virginia, USA
+1 FAMC @F66@
+1 _UID ABCDEF150
+0 @I151@ INDI
+1 NAME Walter May /Hansen/
+1 SEX M
+1 BIRT
+2 DATE 22 JUL 1801
+2 PLAC Columbus, Franklin, Ohio, USA
+1 DEAT
+2 DATE BEF 1887
+1 FAMC @F68@
+1 FAMS @F67@
+1 _UID ABCDEF151
+0 @I152@ INDI
+1 NAME Karin Joseph /Baker/
+2 GIVN Karin Joseph
+2 SURN Baker
+1 SEX F
+1 BIRT
+2 DATE 6 SEP 1792
+2 PLAC Salem, Essex, Massachusetts, USA
+1 DEAT
+2 DATE 12 FEB 1823
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMC @F69@
+1 FAMS @F67@
+1 _UID ABCDEF152
+0 @I153@ INDI
+1 NAME Joseph Allen /Hansen/
+2 GIVN Joseph Allen
+2 SURN Hansen
+1 SEX M
+1 BIRT
+2 DATE OCT 1769
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT Y
+1 FAMS @F68@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF153
+0 @I155@ INDI
+1 NAME Eliza Magdalena /Hansen/
+2 GIVN Eliza Magdalena
+2 SURN Hansen
+1 SEX F
+1 BIRT
+2 DATE BET 1795 AND 1799
+2 PLAC Napoli, Campania, Italy
+1 DEAT
+2 DATE 21 FEB 1852
+1 FAMC @F68@
+1 _UID ABCDEF155
+0 @I156@ INDI
+1 NAME Alexander /Baker/
+1 SEX M
+1 BIRT
+2 PLAC , , Ohio, USA
+1 DEAT
+2 DATE 25 NOV 1832
+2 PLAC Stuttgart, Württemberg, Germany
+1 FAMS @F69@
+1 _UID ABCDEF156
+0 @I157@ INDI
+1 NAME Ellen Wilhelmina /Sullivan/
+2 GIVN Ellen Wilhelmina
+2 SURN Sullivan
+1 SEX F
+1 BIRT
+2 DATE 20 SEP 1758
+2 PLAC Rouen, Normandie, France
+1 DEAT
+2 DATE 11 MAY 1808
+1 FAMC @F70@
+1 FAMS @F69@
+1 _UID ABCDEF157
+0 @I158@ INDI
+1 NAME Ingrid /Baker/
+1 SEX F
+1 BIRT
+2 DATE SEP 1785
+2 PLAC München, Bayern, Germany
+1 DEAT
+2 DATE ABT 1848
+1 FAMC @F69@
+1 _UID ABCDEF158
+0 @I159@ INDI
+1 NAME Françoise /Baker/
+1 SEX F
+1 BIRT
+2 DATE 1 APR 1784
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT
+2 DATE SEP 1863
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 FAMC @F69@
+1 _UID ABCDEF159
+0 @I160@ INDI
+1 NAME Jean Jean Alexander Anders /Sullivan/
+2 GIVN Jean Jean Alexander Anders
+2 SURN Sullivan
+1 SEX M
+1 BIRT
+2 DATE 14 JUN 1727
+1 DEAT
+2 DATE BET 1769 AND 1773
+1 FAMS @F70@
+1 _UID ABCDEF160
+0 @I161@ INDI
+1 NAME Edna /McCarthy/
+1 NAME Edna /Lindqvist/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 27 JAN 1733
+2 PLAC Bergen, Hordaland, Norway
+1 DEAT
+2 DATE BEF 1807
+2 PLAC Napoli, Campania, Italy
+1 FAMS @F70@
+1 _UID ABCDEF161
+0 @I162@ INDI
+1 NAME Frederick /Morris/
+2 NICK Sis
+1 SEX M
+1 BIRT
+2 DATE JAN 1884
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT
+2 DATE NOV 1934
+2 PLAC Hamburg, Germany
+1 FAMC @F72@
+1 FAMS @F71@
+1 _UID ABCDEF162
+0 @I163@ INDI
+1 NAME Susannah Henry /Lewis/
+2 GIVN Susannah Henry
+2 SURN Lewis
+1 SEX F
+1 BIRT
+2 DATE OCT 1894
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT Y
+1 FAMC @F80@
+1 FAMS @F71@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF163
+0 @I164@ INDI
+1 NAME Ludwig /Morris/
+1 SEX M
+1 BIRT
+2 DATE ABT 1862
+2 PLAC Chicago, Cook, Illinois, USA
+1 DEAT
+2 DATE 25 DEC 1951
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 FAMC @F73@
+1 FAMS @F72@
+1 _UID ABCDEF164
+0 @I166@ INDI
+1 NAME Antonio Franklin /Morris/
+1 SEX M
+1 BIRT
+2 DATE MAY 1823
+1 DEAT
+2 DATE ABT 1912
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 FAMC @F74@
+1 FAMS @F73@
+1 _UID ABCDEF166
+0 @I167@ INDI
+1 NAME Eliza Theodore Nora /Smith/
+2 GIVN Eliza Theodore Nora
+2 SURN Smith
+1 SEX F
+1 BIRT
+2 DATE 7 NOV 1839
+1 DEAT
+2 DATE 19 NOV 1876
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMC @F78@
+1 FAMS @F73@
+1 _UID ABCDEF167
+0 @I168@ INDI
+1 NAME Robert /Morris/
+1 SEX M
+1 BIRT
+2 DATE 2 APR 1796
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 DEAT
+2 DATE 24 JUL 1835
+2 PLAC Bergen, Hordaland, Norway
+1 FAMC @F75@
+1 FAMS @F74@
+1 _UID ABCDEF168
+0 @I169@ INDI
+1 NAME Dorothy /Bell/
+1 SEX F
+1 DEAT
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 FAMS @F74@
+1 _UID ABCDEF169
+0 @I170@ INDI
+1 NAME William /Morris/
+1 SEX M
+1 BIRT
+2 DATE MAR 1766
+1 DEAT
+2 DATE 14 AUG 1816
+2 PLAC London, Middlesex, England
+1 FAMC @F76@
+1 FAMS @F75@
+1 _UID ABCDEF170
+0 @I171@ INDI
+1 NAME Elizabeth /MacDonald/
+1 SEX F
+1 BIRT
+2 PLAC Hamburg, Germany
+1 DEAT
+2 DATE 25 JUN 1827
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMC @F77@
+1 FAMS @F75@
+1 _UID ABCDEF171
+0 @I172@ INDI
+1 NAME Samuel /Morris/
+1 SEX M
+1 BIRT
+2 DATE OCT 1735
+2 PLAC Cardiff, Glamorgan, Wales
+1 DEAT
+2 DATE JAN 1790
+2 PLAC Edinburgh, Midlothian, Scotland
+1 FAMS @F76@
+1 _UID ABCDEF172
+0 @I173@ INDI
+1 NAME Isobel /Moore/
+1 SEX F
+1 BIRT
+2 PLAC Leeds, Yorkshire, England
+1 DEAT
+2 DATE JUN 1802
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 FAMS @F76@
+1 _UID ABCDEF173
+0 @I174@ INDI
+1 NAME Louisa Magdalena /Morris/
+2 GIVN Louisa Magdalena
+2 SURN Morris
+1 SEX F
+1 BIRT
+2 DATE MAY 1765
+2 PLAC , , Ohio, USA
+1 DEAT
+2 DATE 23 APR 1812
+1 FAMC @F76@
+1 _UID ABCDEF174
+0 @I175@ INDI
+1 NAME Zofia Alexander /Morris/
+1 SEX F
+1 BIRT
+2 DATE AUG 1764
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 DEAT
+2 DATE 20 MAY 1800
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 FAMC @F76@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF175
+0 @I176@ INDI
+1 NAME Harriet /Morris/
+1 SEX F
+1 BIRT
+2 DATE 14 JUN 1770
+2 PLAC Portland, Multnomah, Oregon, USA
+1 DEAT
+2 DATE 26 JAN 1856
+2 PLAC Galway, County Galway, Ireland
+1 FAMC @F76@
+1 _UID ABCDEF176
+0 @I177@ INDI
+1 NAME Frederick /MacDonald/
+1 SEX M
+1 BIRT
+2 DATE 28 MAY 1738
+2 PLAC Cardiff, Glamorgan, Wales
+1 DEAT
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMS @F77@
+1 _UID ABCDEF177
+0 @I178@ INDI
+1 NAME Agnes Jean /von Hohenzollern-Sigmaringen/
+1 SEX F
+1 BIRT
+2 PLAC Richmond, Henrico, Virginia, USA
+1 DEAT
+2 DATE JAN 1793
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 FAMS @F77@
+1 _UID ABCDEF178
+0 @I179@ INDI
+1 NAME George Rose /Smith/
+1 NAME George Rose /Brown/
+2 TYPE married
+1 SEX M
+1 BIRT
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 DEAT
+2 DATE 11 JAN 1852
+1 FAMC @F79@
+1 FAMS @F78@
+1 _UID ABCDEF179
+0 @I180@ INDI
+1 NAME Åsa Lynn /Richter/
+1 SEX F
+1 BIRT
+2 DATE 5 MAR 1808
+2 PLAC München, Bayern, Germany
+1 DEAT
+2 DATE 2 FEB 1852
+2 PLAC Chicago, Cook, Illinois, USA
+1 FAMS @F78@
+1 _UID ABCDEF180
+0 @I181@ INDI
+1 NAME Jean /Smith/
+1 SEX M
+1 BIRT
+2 DATE BEF 1784
+2 PLAC London, Middlesex, England
+1 DEAT
+2 DATE BEF 1847
+2 PLAC Richmond, Henrico, Virginia, USA
+1 FAMS @F79@
+1 _UID ABCDEF181
+0 @I182@ INDI
+1 NAME Karin /Bailey/
+1 SEX F
+1 BIRT
+2 PLAC Richmond, Henrico, Virginia, USA
+1 DEAT
+2 DATE 16 SEP 1828
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMS @F79@
+1 _UID ABCDEF182
+0 @I184@ INDI
+1 NAME Wilhelmina Magdalena /Anderson/
+1 SEX F
+1 BIRT
+2 DATE 26 APR 1874
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 DEAT
+2 DATE 1911
+2 PLAC Galway, County Galway, Ireland
+1 FAMC @F81@
+1 FAMS @F80@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF184
+0 @I185@ INDI
+1 NAME Edward Marie /Anderson/
+2 GIVN Edward Marie
+2 SURN Anderson
+1 SEX M
+1 BIRT
+2 DATE MAY 1843
+2 PLAC Rouen, Normandie, France
+1 DEAT
+2 DATE BEF 1903
+2 PLAC Leeds, Yorkshire, England
+1 FAMC @F82@
+1 FAMS @F81@
+1 _UID ABCDEF185
+0 @I186@ INDI
+1 NAME Florence /Morris/
+1 SEX F
+1 BIRT
+2 DATE FEB 1845
+2 PLAC Portland, Multnomah, Oregon, USA
+1 DEAT
+2 DATE APR 1888
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 FAMC @F85@
+1 FAMS @F81@
+1 _UID ABCDEF186
+0 @I187@ INDI
+1 NAME Albert /Anderson/
+1 SEX M
+1 BIRT
+2 DATE MAR 1879
+2 PLAC Galway, County Galway, Ireland
+1 DEAT
+2 DATE BEF 1923
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 FAMC @F81@
+1 _UID ABCDEF187
+0 @I188@ INDI
+1 NAME Ruth /Anderson/
+1 SEX F
+1 BIRT
+2 DATE 19 FEB 1877
+2 PLAC Cardiff, Glamorgan, Wales
+1 DEAT
+2 DATE 16 JAN 1913
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 FAMC @F81@
+1 _UID ABCDEF188
+0 @I189@ INDI
+1 NAME Ellen Marie /Anderson/
+2 GIVN Ellen Marie
+2 SURN Anderson
+1 NAME Ellen Marie /Moore/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 24 FEB 1881
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 DEAT
+2 DATE 26 NOV 1961
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMC @F81@
+1 _UID ABCDEF189
+0 @I190@ INDI
+1 NAME Charles Wilhelmina /Anderson/
+2 GIVN Charles Wilhelmina
+2 SURN Anderson
+1 SEX M
+1 BIRT
+2 DATE NOV 1871
+2 PLAC Boston, Suffolk, Massachusetts, USA
+1 DEAT
+2 PLAC Göteborg, Västra Götaland, Sweden
+1 FAMC @F81@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF190
+0 @I191@ INDI
+1 NAME Ernest Franklin /Anderson/
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 1813
+2 PLAC Napoli, Campania, Italy
+1 DEAT
+2 DATE 23 DEC 1901
+2 PLAC Edinburgh, Midlothian, Scotland
+1 FAMS @F82@
+1 _UID ABCDEF191
+0 @I192@ INDI
+1 NAME Agnes /Kelly/
+1 SEX F
+1 BIRT
+2 DATE JUN 1821
+2 PLAC , , Ohio, USA
+1 DEAT
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 FAMC @F83@
+1 FAMS @F82@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF192
+0 @I193@ INDI
+1 NAME Angus Franklin /Anderson/
+1 SEX M
+1 BIRT
+2 DATE NOV 1841
+2 PLAC Richmond, Henrico, Virginia, USA
+1 DEAT
+2 DATE ABT 1926
+1 FAMC @F82@
+1 _UID ABCDEF193
+0 @I194@ INDI
+1 NAME Thomas /Kelly/
+1 SEX M
+1 BIRT
+2 DATE SEP 1792
+2 PLAC Columbus, Franklin, Ohio, USA
+1 DEAT
+2 DATE OCT 1846
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMS @F83@
+1 _UID ABCDEF194
+0 @I195@ INDI
+1 NAME Jane Grace /Koch/
+2 GIVN Jane Grace
+2 SURN Koch
+1 SEX F
+1 BIRT
+2 DATE 12 JAN 1801
+2 PLAC Napoli, Campania, Italy
+1 DEAT
+2 PLAC Wheeling, , West Virginia, USA
+1 FAMC @F84@
+1 FAMS @F83@
+1 _UID ABCDEF195
+0 @I196@ INDI
+1 NAME Zofia /Kelly/
+1 SEX F
+1 BIRT
+2 DATE 1814
+2 PLAC München, Bayern, Germany
+1 DEAT
+2 DATE BET 1868 AND 1872
+2 PLAC Columbus, Franklin, Ohio, USA
+1 FAMC @F83@
+1 _UID ABCDEF196
+0 @I197@ INDI
+1 NAME Joseph /Kelly/
+1 SEX M
+1 BIRT
+2 DATE 14 DEC 1814
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 DEAT
+2 DATE AFT 1882
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 FAMC @F83@
+1 _UID ABCDEF197
+0 @I198@ INDI
+1 NAME Alexander Franklin /Kelly/
+1 SEX M
+1 BIRT
+2 DATE 18 DEC 1816
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 DEAT
+2 DATE 7 DEC 1899
+2 PLAC Cedar Rapids, Linn, Iowa, USA
+1 FAMC @F83@
+1 _UID ABCDEF198
+0 @I199@ INDI
+1 NAME Ernest /Koch/
+1 SEX M
+1 BIRT
+2 DATE 16 SEP 1777
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 DEAT
+2 DATE FEB 1809
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMS @F84@
+1 _UID ABCDEF199
+0 @I201@ INDI
+1 NAME Józef Henry /Morris/
+2 GIVN Józef Henry
+2 SURN Morris
+1 SEX M
+1 BIRT
+2 DATE 26 OCT 1817
+2 PLAC Cork, County Cork, Ireland
+1 DEAT
+2 DATE 25 FEB 1899
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 FAMC @F86@
+1 FAMS @F85@
+1 _UID ABCDEF201
+0 @I202@ INDI
+1 NAME Charlotte /Lefèvre/
+1 SEX F
+1 BIRT
+2 DATE 15 APR 1826
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT
+2 DATE APR 1878
+1 FAMC @F89@
+1 FAMS @F85@
+1 _UID ABCDEF202
+0 @I203@ INDI
+1 NAME Charles /Morris/
+1 SEX M
+1 BIRT
+2 DATE AFT 1784
+2 PLAC Wheeling, , West Virginia, USA
+1 DEAT
+2 DATE 18 MAR 1846
+2 PLAC Cork, County Cork, Ireland
+1 FAMC @F87@
+1 FAMS @F86@
+1 _UID ABCDEF203
+0 @I204@ INDI
+1 NAME Mary /Davis/
+1 NAME Mary /Peterson/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 3 OCT 1798
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 DEAT
+2 DATE 23 JUN 1833
+1 FAMC @F88@
+1 FAMS @F86@
+1 _UID ABCDEF204
+0 @I205@ INDI
+1 NAME Frederick /Morris/
+1 SEX M
+1 BIRT
+2 DATE APR 1756
+2 PLAC Galway, County Galway, Ireland
+1 DEAT
+2 DATE 17 JUL 1815
+1 FAMS @F87@
+1 _UID ABCDEF205
+0 @I206@ INDI
+1 NAME Helen /Rossi/
+1 SEX F
+1 BIRT
+2 PLAC Chicago, Cook, Illinois, USA
+1 DEAT
+2 DATE OCT 1814
+2 PLAC Dallas, Dallas, Texas, USA
+1 FAMS @F87@
+1 _UID ABCDEF206
+0 @I207@ INDI
+1 NAME Rosa /Morris/
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1789
+2 PLAC Salem, Essex, Massachusetts, USA
+1 DEAT
+2 DATE 23 OCT 1854
+2 PLAC Cork, County Cork, Ireland
+1 FAMC @F87@
+1 _UID ABCDEF207
+0 @I208@ INDI
+1 NAME Heinrich Allen /Morris/
+1 SEX M
+1 BIRT
+2 DATE 1787
+1 DEAT
+2 DATE 16 AUG 1839
+2 PLAC Salem, Essex, Massachusetts, USA
+1 FAMC @F87@
+1 _UID ABCDEF208
+0 @I209@ INDI
+1 NAME Martha /Morris/
+1 SEX F
+1 BIRT
+2 DATE JUL 1781
+1 DEAT Y
+1 FAMC @F87@
+1 _UID ABCDEF209
+0 @I210@ INDI
+1 NAME Harriet James /Morris/
+2 GIVN Harriet James
+2 SURN Morris
+1 SEX F
+1 BIRT
+2 DATE ABT 1787
+2 PLAC Columbus, Franklin, Ohio, USA
+1 DEAT
+2 DATE 4 DEC 1821
+2 PLAC Dublin, County Dublin, Ireland
+1 FAMC @F87@
+1 _UID ABCDEF210
+0 @I211@ INDI
+1 NAME James /Davis/
+2 NICK Bud
+1 SEX M
+1 BIRT
+2 DATE 23 NOV 1774
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 DEAT
+2 DATE ABT 1832
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 FAMS @F88@
+1 _UID ABCDEF211
+0 @I212@ INDI
+1 NAME Charlotte /Gallagher/
+1 SEX F
+1 BIRT
+2 DATE MAY 1777
+2 PLAC Napoli, Campania, Italy
+1 DEAT
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 FAMS @F88@
+1 _UID ABCDEF212
+0 @I213@ INDI
+1 NAME Lars /Lefèvre/
+1 SEX M
+1 BIRT
+2 DATE DEC 1791
+2 PLAC , , Ohio, USA
+1 DEAT
+2 DATE SEP 1826
+1 FAMS @F89@
+1 _UID ABCDEF213
+0 @I214@ INDI
+1 NAME Helen /Harris/
+1 SEX F
+1 BIRT
+2 DATE 4 MAR 1799
+2 PLAC Stuttgart, Württemberg, Germany
+1 DEAT
+2 DATE 3 JUN 1839
+2 PLAC Cardiff, Glamorgan, Wales
+1 FAMC @F90@
+1 FAMS @F89@
+1 _UID ABCDEF214
+0 @I215@ INDI
+1 NAME Arthur /Harris/
+1 SEX M
+1 BIRT
+2 DATE BEF 1760
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 DEAT
+2 DATE JUN 1819
+2 PLAC Edinburgh, Midlothian, Scotland
+1 FAMS @F90@
+1 _UID ABCDEF215
+0 @I216@ INDI
+1 NAME Alice /Stewart/
+1 SEX F
+1 BIRT
+2 DATE BET 1778 AND 1782
+2 PLAC London, Middlesex, England
+1 DEAT
+2 DATE AFT 1831
+1 FAMS @F90@
+1 NOTE Lived a long and interesting life.
+2 CONT Moved west in search of land, then back again. Lorem ipsum dolor sit a
+2 CONC met, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consecte
+2 CONC tur adipiscing elit. 
+1 _UID ABCDEF216
+0 @I217@ INDI
+1 NAME Marcus David /Bennett/
+2 NICK Sis
+1 SEX M
+1 BIRT
+2 DATE FEB 1974
+2 PLAC Richmond, Henrico, Virginia, USA
+1 FAMS @F91@
+1 _UID ABCDEF217
+0 @I218@ INDI
+1 NAME Owen Thomas /Bennett/
+2 GIVN Owen Thomas
+2 SURN Bennett
+1 SEX M
+1 BIRT
+2 DATE 16 FEB 2006
+1 DEAT
+2 PLAC Wheeling, , West Virginia, USA
+1 FAMC @F91@
+1 _UID ABCDEF218
+0 @I219@ INDI
+1 NAME Raymond /Hargrove/
+1 SEX M
+1 BIRT
+2 DATE 28 NOV 1948
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 FAMS @F92@
+1 _UID ABCDEF219
+0 @I220@ INDI
+1 NAME Pat /Quincy/
+1 _UID ABCDEF220
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 MARR
+2 DATE 13 JUN 1971
+2 PLAC London, Middlesex, England
+1 CHIL @I1@
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+0 @F3@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 MARR
+2 DATE 11 JUN 1905
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 CHIL @I4@
+0 @F4@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 MARR
+2 PLAC Portland, Multnomah, Oregon, USA
+1 CHIL @I6@
+0 @F5@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 MARR
+2 DATE OCT 1837
+2 PLAC Dallas, Dallas, Texas, USA
+1 CHIL @I8@
+0 @F6@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 MARR
+2 DATE 26 SEP 1805
+2 PLAC Edinburgh, Midlothian, Scotland
+1 CHIL @I10@
+0 @F7@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I11@
+0 @F8@ FAM
+1 HUSB @I16@
+1 WIFE @I17@
+1 MARR
+2 DATE 4 FEB 1790
+2 PLAC Bergen, Hordaland, Norway
+1 CHIL @I15@
+0 @F9@ FAM
+1 HUSB @I18@
+1 WIFE @I19@
+1 MARR
+2 DATE ABT 1838
+1 CHIL @I9@
+0 @F10@ FAM
+1 HUSB @I20@
+1 MARR
+2 DATE AFT 1811
+2 PLAC Hamburg, Germany
+1 CHIL @I18@
+1 CHIL @I97@
+0 @F11@ FAM
+1 HUSB @I22@
+1 WIFE @I23@
+1 MARR
+2 DATE BEF 1780
+2 PLAC Rouen, Normandie, France
+1 CHIL @I20@
+0 @F12@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 MARR
+2 DATE BET 1753 AND 1757
+2 PLAC Napoli, Campania, Italy
+1 CHIL @I22@
+0 @F13@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 MARR
+2 DATE AUG 1753
+2 PLAC Dallas, Dallas, Texas, USA
+1 CHIL @I23@
+0 @F14@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I19@
+0 @F15@ FAM
+1 WIFE @I31@
+1 MARR
+2 DATE EST 1792
+2 PLAC Hamburg, Germany
+1 CHIL @I28@
+0 @F16@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 MARR
+2 DATE 11 OCT 1765
+2 PLAC , , Ohio, USA
+1 CHIL @I31@
+1 CHIL @I94@
+0 @F17@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 MARR
+2 PLAC Portland, Multnomah, Oregon, USA
+1 CHIL @I29@
+0 @F18@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 MARR
+2 PLAC Bergen, Hordaland, Norway
+1 CHIL @I35@
+0 @F19@ FAM
+1 HUSB @I38@
+1 WIFE @I39@
+1 MARR
+2 DATE MAR 1884
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 CHIL @I7@
+0 @F20@ FAM
+1 HUSB @I40@
+1 WIFE @I41@
+1 MARR
+2 DATE 14 SEP 1856
+2 PLAC Hamburg, Germany
+1 CHIL @I38@
+0 @F21@ FAM
+1 HUSB @I42@
+1 WIFE @I43@
+1 MARR
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 CHIL @I40@
+0 @F22@ FAM
+1 HUSB @I44@
+1 WIFE @I45@
+1 MARR
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 CHIL @I43@
+0 @F23@ FAM
+1 HUSB @I46@
+1 WIFE @I47@
+1 MARR
+2 PLAC Richmond, Henrico, Virginia, USA
+1 CHIL @I45@
+0 @F24@ FAM
+1 HUSB @I48@
+1 WIFE @I49@
+1 MARR
+2 DATE 20 NOV 1825
+2 PLAC Cardiff, Glamorgan, Wales
+1 CHIL @I41@
+0 @F25@ FAM
+1 HUSB @I50@
+1 WIFE @I51@
+1 MARR
+2 DATE 16 JUL 1794
+2 PLAC London, Middlesex, England
+1 CHIL @I49@
+0 @F26@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 MARR
+2 PLAC Portland, Multnomah, Oregon, USA
+1 CHIL @I39@
+1 CHIL @I54@
+1 CHIL @I55@
+1 CHIL @I56@
+0 @F27@ FAM
+1 HUSB @I57@
+1 WIFE @I58@
+1 MARR
+2 DATE AFT 1822
+2 PLAC Chicago, Cook, Illinois, USA
+1 CHIL @I52@
+0 @F28@ FAM
+1 HUSB @I59@
+1 WIFE @I60@
+1 MARR
+2 DATE 24 MAR 1791
+1 CHIL @I58@
+0 @F29@ FAM
+1 HUSB @I61@
+1 WIFE @I62@
+1 MARR
+2 PLAC Cork, County Cork, Ireland
+1 CHIL @I59@
+0 @F30@ FAM
+1 HUSB @I63@
+1 WIFE @I64@
+1 MARR
+2 DATE 20 FEB 1765
+1 CHIL @I60@
+0 @F31@ FAM
+1 HUSB @I65@
+1 WIFE @I66@
+1 MARR
+2 DATE 25 APR 1828
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 CHIL @I53@
+0 @F32@ FAM
+1 HUSB @I67@
+1 WIFE @I68@
+1 MARR
+2 DATE 6 JUL 1808
+2 PLAC Dallas, Dallas, Texas, USA
+1 CHIL @I66@
+0 @F33@ FAM
+1 HUSB @I69@
+1 WIFE @I70@
+1 MARR
+2 DATE 15 NOV 1769
+2 PLAC Göteborg, Västra Götaland, Sweden
+1 CHIL @I67@
+0 @F34@ FAM
+1 HUSB @I71@
+1 WIFE @I72@
+1 MARR
+2 PLAC Napoli, Campania, Italy
+1 CHIL @I68@
+0 @F35@ FAM
+1 HUSB @I73@
+1 WIFE @I74@
+1 MARR
+2 DATE 1 DEC 1911
+2 PLAC Bergen, Hordaland, Norway
+1 CHIL @I5@
+0 @F36@ FAM
+1 HUSB @I75@
+1 WIFE @I76@
+1 MARR
+2 DATE 17 JUL 1871
+2 PLAC Hamburg, Germany
+1 CHIL @I73@
+0 @F37@ FAM
+1 HUSB @I77@
+1 WIFE @I78@
+1 CHIL @I75@
+0 @F38@ FAM
+1 HUSB @I79@
+1 WIFE @I80@
+1 MARR
+2 DATE 16 JUN 1824
+1 CHIL @I77@
+0 @F39@ FAM
+1 HUSB @I81@
+1 WIFE @I82@
+1 MARR
+2 DATE 18 FEB 1794
+2 PLAC Salem, Essex, Massachusetts, USA
+1 CHIL @I79@
+0 @F40@ FAM
+1 HUSB @I83@
+1 WIFE @I84@
+1 MARR
+2 DATE 18 MAR 1771
+2 PLAC Dallas, Dallas, Texas, USA
+1 CHIL @I82@
+1 CHIL @I85@
+1 CHIL @I86@
+1 CHIL @I87@
+1 CHIL @I88@
+0 @F41@ FAM
+1 HUSB @I89@
+1 WIFE @I90@
+1 MARR
+2 DATE (about the time of the harvest 1791)
+1 CHIL @I80@
+0 @F42@ FAM
+1 HUSB @I91@
+1 WIFE @I92@
+1 MARR
+2 DATE MAY 1827
+1 CHIL @I78@
+0 @F43@ FAM
+1 HUSB @I93@
+1 WIFE @I94@
+1 MARR
+2 DATE 23 APR 1800
+2 PLAC Chicago, Cook, Illinois, USA
+1 CHIL @I91@
+0 @F44@ FAM
+1 HUSB @I95@
+1 WIFE @I96@
+1 MARR
+2 PLAC Atlanta, Fulton, Georgia, USA
+1 CHIL @I93@
+0 @F45@ FAM
+1 HUSB @I97@
+1 WIFE @I98@
+1 MARR
+2 PLAC Cardiff, Glamorgan, Wales
+1 CHIL @I76@
+1 CHIL @I99@
+1 CHIL @I100@
+1 CHIL @I101@
+0 @F46@ FAM
+1 HUSB @I102@
+1 WIFE @I103@
+1 MARR
+2 DATE 21 FEB 1880
+1 CHIL @I74@
+0 @F47@ FAM
+1 HUSB @I104@
+1 WIFE @I105@
+1 MARR
+2 DATE 23 OCT 1851
+2 PLAC Richmond, Henrico, Virginia, USA
+1 CHIL @I103@
+0 @F48@ FAM
+1 HUSB @I106@
+1 WIFE @I107@
+1 CHIL @I104@
+0 @F49@ FAM
+1 HUSB @I108@
+1 WIFE @I109@
+1 MARR
+2 DATE 4 AUG 1786
+1 CHIL @I106@
+0 @F50@ FAM
+1 HUSB @I110@
+1 WIFE @I111@
+1 MARR
+2 DATE 9 MAY 1802
+1 CHIL @I107@
+0 @F51@ FAM
+1 HUSB @I112@
+1 WIFE @I113@
+1 MARR
+2 DATE 22 JUN 1777
+1 CHIL @I110@
+0 @F52@ FAM
+1 HUSB @I114@
+1 WIFE @I115@
+1 MARR
+2 DATE AFT 1770
+2 PLAC Salem, Essex, Massachusetts, USA
+1 CHIL @I111@
+0 @F53@ FAM
+1 HUSB @I116@
+1 WIFE @I117@
+1 MARR
+2 DATE 22 MAY 1824
+2 PLAC Springfield, Sangamon, Illinois, USA
+1 CHIL @I105@
+1 CHIL @I118@
+1 CHIL @I119@
+0 @F54@ FAM
+1 HUSB @I120@
+1 WIFE @I121@
+1 MARR
+2 DATE 8 AUG 1798
+2 PLAC Bergen, Hordaland, Norway
+1 CHIL @I117@
+0 @F55@ FAM
+1 HUSB @I122@
+1 WIFE @I123@
+1 MARR
+2 DATE 16 FEB 1761
+2 PLAC Cardiff, Glamorgan, Wales
+1 CHIL @I120@
+0 @F56@ FAM
+1 HUSB @I124@
+1 WIFE @I125@
+1 MARR
+2 DATE 18 MAY 1778
+1 CHIL @I121@
+0 @F57@ FAM
+1 HUSB @I126@
+1 WIFE @I127@
+1 MARR
+2 DATE 6 FEB 1941
+2 PLAC Burlington, Chittenden, Vermont, USA
+1 CHIL @I3@
+0 @F58@ FAM
+1 HUSB @I128@
+1 WIFE @I129@
+1 MARR
+2 DATE BEF 1912
+2 PLAC Cork, County Cork, Ireland
+1 CHIL @I126@
+0 @F59@ FAM
+1 HUSB @I130@
+1 WIFE @I131@
+1 MARR
+2 DATE 14 JUN 1888
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 CHIL @I128@
+0 @F60@ FAM
+1 WIFE @I133@
+1 MARR
+2 DATE MAY 1869
+1 CHIL @I131@
+0 @F61@ FAM
+1 HUSB @I134@
+1 WIFE @I135@
+1 MARR
+2 DATE AFT 1848
+2 PLAC Wheeling, , West Virginia, USA
+1 CHIL @I133@
+0 @F62@ FAM
+1 HUSB @I136@
+1 WIFE @I137@
+1 MARR
+2 DATE 5 MAR 1821
+2 PLAC Edinburgh, Midlothian, Scotland
+1 CHIL @I135@
+0 @F63@ FAM
+1 HUSB @I138@
+1 WIFE @I139@
+1 MARR
+2 DATE BEF 1798
+2 PLAC Lancaster, Lancaster, Pennsylvania, USA
+1 CHIL @I136@
+0 @F64@ FAM
+1 HUSB @I140@
+1 WIFE @I141@
+1 MARR
+2 DATE 9 DEC 1794
+2 PLAC Galway, County Galway, Ireland
+1 CHIL @I137@
+0 @F65@ FAM
+1 HUSB @I142@
+1 WIFE @I143@
+1 MARR
+2 PLAC Edinburgh, Midlothian, Scotland
+1 CHIL @I129@
+1 CHIL @I144@
+1 CHIL @I145@
+0 @F66@ FAM
+1 HUSB @I146@
+1 WIFE @I147@
+1 MARR
+2 DATE 20 APR 1861
+2 PLAC Leeds, Yorkshire, England
+1 CHIL @I143@
+1 CHIL @I148@
+1 CHIL @I149@
+1 CHIL @I150@
+0 @F67@ FAM
+1 HUSB @I151@
+1 WIFE @I152@
+1 MARR
+2 DATE 13 AUG 1822
+2 PLAC Cardiff, Glamorgan, Wales
+1 CHIL @I146@
+0 @F68@ FAM
+1 HUSB @I153@
+1 CHIL @I151@
+1 CHIL @I155@
+0 @F69@ FAM
+1 HUSB @I156@
+1 WIFE @I157@
+1 MARR
+2 DATE BEF 1789
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 CHIL @I152@
+1 CHIL @I158@
+1 CHIL @I159@
+0 @F70@ FAM
+1 HUSB @I160@
+1 WIFE @I161@
+1 MARR
+2 DATE AUG 1754
+1 CHIL @I157@
+0 @F71@ FAM
+1 HUSB @I162@
+1 WIFE @I163@
+1 MARR
+2 DATE EST 1916
+2 PLAC Hamburg, Germany
+1 CHIL @I127@
+0 @F72@ FAM
+1 HUSB @I164@
+1 MARR
+2 DATE 26 OCT 1879
+2 PLAC Galway, County Galway, Ireland
+1 CHIL @I162@
+0 @F73@ FAM
+1 HUSB @I166@
+1 WIFE @I167@
+1 MARR
+2 DATE 14 DEC 1860
+2 PLAC London, Middlesex, England
+1 CHIL @I164@
+0 @F74@ FAM
+1 HUSB @I168@
+1 WIFE @I169@
+1 MARR
+2 DATE 26 JUN 1821
+2 PLAC Stuttgart, Württemberg, Germany
+1 CHIL @I166@
+0 @F75@ FAM
+1 HUSB @I170@
+1 WIFE @I171@
+1 MARR
+2 DATE 15 MAY 1793
+2 PLAC Stuttgart, Württemberg, Germany
+1 CHIL @I168@
+0 @F76@ FAM
+1 HUSB @I172@
+1 WIFE @I173@
+1 CHIL @I170@
+1 CHIL @I174@
+1 CHIL @I175@
+1 CHIL @I176@
+0 @F77@ FAM
+1 HUSB @I177@
+1 WIFE @I178@
+1 MARR
+2 DATE BEF 1763
+2 PLAC Bergen, Hordaland, Norway
+1 CHIL @I171@
+0 @F78@ FAM
+1 HUSB @I179@
+1 WIFE @I180@
+1 CHIL @I167@
+0 @F79@ FAM
+1 HUSB @I181@
+1 WIFE @I182@
+1 MARR
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 CHIL @I179@
+0 @F80@ FAM
+1 WIFE @I184@
+1 CHIL @I163@
+0 @F81@ FAM
+1 HUSB @I185@
+1 WIFE @I186@
+1 MARR
+2 DATE 10 JAN 1873
+1 CHIL @I184@
+1 CHIL @I187@
+1 CHIL @I188@
+1 CHIL @I189@
+1 CHIL @I190@
+0 @F82@ FAM
+1 HUSB @I191@
+1 WIFE @I192@
+1 MARR
+2 DATE 25 DEC 1840
+2 PLAC Köln, Nordrhein-Westfalen, Germany
+1 CHIL @I185@
+1 CHIL @I193@
+0 @F83@ FAM
+1 HUSB @I194@
+1 WIFE @I195@
+1 MARR
+2 PLAC Milwaukee, Milwaukee, Wisconsin, USA
+1 CHIL @I192@
+1 CHIL @I196@
+1 CHIL @I197@
+1 CHIL @I198@
+0 @F84@ FAM
+1 HUSB @I199@
+1 MARR
+2 PLAC Rouen, Normandie, France
+1 CHIL @I195@
+0 @F85@ FAM
+1 HUSB @I201@
+1 WIFE @I202@
+1 MARR
+2 PLAC Wheeling, , West Virginia, USA
+1 CHIL @I186@
+0 @F86@ FAM
+1 HUSB @I203@
+1 WIFE @I204@
+1 MARR
+2 DATE 4 OCT 1816
+2 PLAC Kraków, Małopolskie, Poland
+1 CHIL @I201@
+0 @F87@ FAM
+1 HUSB @I205@
+1 WIFE @I206@
+1 MARR
+2 DATE 11 JUL 1784
+2 PLAC Cardiff, Glamorgan, Wales
+1 CHIL @I203@
+1 CHIL @I207@
+1 CHIL @I208@
+1 CHIL @I209@
+1 CHIL @I210@
+0 @F88@ FAM
+1 HUSB @I211@
+1 WIFE @I212@
+1 MARR
+2 DATE 15 JUN 1794
+2 PLAC Columbus, Franklin, Ohio, USA
+1 CHIL @I204@
+0 @F89@ FAM
+1 HUSB @I213@
+1 WIFE @I214@
+1 MARR
+2 DATE 23 SEP 1824
+2 PLAC , , Ohio, USA
+1 CHIL @I202@
+0 @F90@ FAM
+1 HUSB @I215@
+1 WIFE @I216@
+1 MARR
+2 DATE 19 DEC 1795
+2 PLAC Napoli, Campania, Italy
+1 CHIL @I214@
+0 @F91@ FAM
+1 HUSB @I217@
+1 WIFE @I1@
+1 MARR
+2 DATE JAN 2003
+1 CHIL @I218@
+0 @F92@ FAM
+1 HUSB @I219@
+1 WIFE @I3@
+1 MARR
+2 DATE 11 SEP 1985
+1 CHIL @I1@
+0 TRLR

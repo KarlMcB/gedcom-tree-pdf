@@ -1,0 +1,185 @@
+<!doctype html>
+<!-- Family Tree PDF Maker. MIT License, Copyright (c) 2026 KarlMcB. Source: https://github.com/KarlMcB/gedcom-tree-pdf
+     This file embeds fonts (SIL Open Font License 1.1 / Apache 2.0) and the pdf-lib and fontkit libraries (MIT).
+     Their license texts are inside this file (see "About & licenses" in the settings panel) and in the repository. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Tree PDF Maker</title>
+<style>
+:root {
+  --bg: #f3f2ee; --panel: #ffffff; --ink: #1f2328; --muted: #6b7280; --line: #e4e1d9; --soft: #f7f6f2;
+  --accent: #2f5d50; --accent-hover: #264c41; --accent-ink: #ffffff; --stage: #d8d5cc; --danger: #b42318;
+  --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 28px rgba(0,0,0,.14);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17181a; --panel: #202225; --ink: #e8e6e1; --muted: #9aa0a6; --line: #32363c; --soft: #1a1c1f;
+    --accent: #5fae94; --accent-hover: #77c2a8; --accent-ink: #0d1f19; --stage: #101113; --danger: #ff8a7a;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 28px rgba(0,0,0,.5);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); overflow: hidden; }
+button, input, select { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+
+#app { display: grid; grid-template-columns: 380px minmax(0, 1fr); grid-template-rows: 54px 1fr; height: 100vh; }
+.topbar { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; padding: 0 16px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: .1px; }
+.brand svg { width: 26px; height: 26px; color: var(--accent); }
+.brand small { font-weight: 400; color: var(--muted); margin-left: 4px; }
+.spacer { flex: 1; }
+.btn { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 7px 14px; cursor: pointer; transition: background .12s, border-color .12s; }
+.btn:hover { background: var(--soft); border-color: color-mix(in srgb, var(--ink) 25%, var(--line)); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; padding: 8px 18px; }
+.btn.primary:hover { background: var(--accent-hover); }
+.btn.primary:disabled { opacity: .45; cursor: not-allowed; }
+.btn.small { padding: 4px 10px; font-size: 13px; }
+.btn:focus-visible, select:focus-visible, input:focus-visible, .pitem:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---- side panel ---- */
+#panel { overflow-y: auto; overflow-x: hidden; background: var(--panel); border-right: 1px solid var(--line); padding: 10px 0 40px; }
+.sec { border-bottom: 1px solid var(--line); }
+.sec > summary { list-style: none; cursor: pointer; padding: 11px 18px; font-weight: 600; display: flex; align-items: center; justify-content: space-between; user-select: none; }
+.sec > summary::-webkit-details-marker { display: none; }
+.sec > summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg) translateY(-2px); transition: transform .15s; }
+.sec[open] > summary::after { transform: rotate(-135deg) translateY(-2px); }
+.sec > summary:hover { background: var(--soft); }
+.sec-body { padding: 4px 18px 16px; display: grid; gap: 11px; grid-template-columns: minmax(0, 1fr); }
+.sec-body.cols { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; }
+.sec-body.cols > :not(.f-color) { grid-column: 1 / -1; }
+.f { display: grid; gap: 4px; min-width: 0; }
+.lbl { font-size: 12.5px; color: var(--muted); }
+.f-check { grid-template-columns: auto 1fr; align-items: start; gap: 8px; cursor: pointer; }
+.f-check input { margin-top: 3px; accent-color: var(--accent); }
+.f-check span { color: var(--ink); }
+.f-color { grid-template-columns: 34px 1fr; align-items: center; gap: 9px; cursor: pointer; }
+.f-color input[type=color] { width: 34px; height: 28px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: none; cursor: pointer; }
+.f-color .lbl { color: var(--ink); font-size: 13px; line-height: 1.2; }
+.f-range .top, .f-number .top { display: flex; justify-content: space-between; align-items: baseline; }
+.f-number .unit { font-size: 12px; color: var(--muted); }
+.licenses { font: 11px/1.4 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow: auto; max-height: 260px; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 8px; margin: 0; }
+.f-range output { font-variant-numeric: tabular-nums; font-size: 12.5px; color: var(--ink); }
+input[type=range] { width: 100%; accent-color: var(--accent); margin: 2px 0; }
+select, input[type=text], input[type=number] { width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); min-width: 0; }
+.fontrow { display: grid; grid-template-columns: 1fr 96px; gap: 8px; }
+.help { font-size: 12px; color: var(--muted); }
+.hint { font-size: 12.5px; color: var(--muted); margin: 0; }
+.group-title { font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: 4px; font-weight: 600; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+/* person picker */
+.filebar { display: flex; align-items: center; gap: 10px; }
+.filebar .name { font-size: 12.5px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+#plist { border: 1px solid var(--line); border-radius: 8px; max-height: 232px; overflow-y: auto; background: var(--soft); }
+.pitem { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px; width: 100%; text-align: left; border: 0; background: transparent; padding: 6px 10px; cursor: pointer; border-bottom: 1px solid var(--line); }
+.pitem:last-child { border-bottom: 0; }
+.pitem:hover { background: color-mix(in srgb, var(--accent) 9%, transparent); }
+.pitem[aria-selected=true] { background: color-mix(in srgb, var(--accent) 20%, transparent); }
+.pitem .pn { font-weight: 550; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pitem .pg { font-size: 11.5px; color: var(--accent); font-weight: 600; align-self: center; grid-row: 1 / span 2; grid-column: 2; white-space: nowrap; }
+.pitem .py { font-size: 12px; color: var(--muted); }
+.pempty { padding: 14px 12px; color: var(--muted); font-size: 13px; text-align: center; }
+.chosen { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 13px; }
+.chosen b { font-weight: 650; }
+
+/* ---- stage ---- */
+#stage { display: grid; grid-template-rows: auto 1fr; min-width: 0; min-height: 0; background: var(--stage); }
+#toolbar { display: flex; align-items: center; gap: 8px; padding: 8px 14px; background: var(--panel); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+#toolbar .info { color: var(--muted); font-size: 13px; margin-left: 8px; flex: 1; min-width: 200px; }
+#toolbar .info b { color: var(--ink); font-weight: 600; }
+#toolbar .info .warn { color: var(--danger); }
+.zoomgrp { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.zoomgrp button { border: 0; border-right: 1px solid var(--line); background: var(--panel); padding: 5px 11px; cursor: pointer; }
+.zoomgrp button:last-child { border-right: 0; }
+.zoomgrp button:hover { background: var(--soft); }
+.zoomgrp .z { min-width: 54px; text-align: center; font-variant-numeric: tabular-nums; cursor: default; padding: 5px 8px; }
+#viewport { overflow: auto; position: relative; cursor: grab; display: flex; align-items: flex-start; }
+#viewport.panning { cursor: grabbing; user-select: none; }
+#pageHost { margin: 24px auto; flex: none; width: max-content; box-shadow: var(--shadow); background: #fff; line-height: 0; }
+#pageHost svg { display: block; }
+.gt-svg text { font-kerning: none; text-rendering: geometricPrecision; }
+.gt-svg [data-pid] { cursor: pointer; }
+#empty { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; }
+.dropcard { max-width: 520px; text-align: center; background: var(--panel); border: 2px dashed color-mix(in srgb, var(--muted) 55%, transparent); border-radius: 18px; padding: 38px 34px; box-shadow: var(--shadow); }
+.dropcard h2 { margin: 6px 0 8px; font-size: 21px; }
+.dropcard p { color: var(--muted); margin: 0 0 20px; }
+.dropcard .btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.dropcard svg { width: 64px; height: 64px; color: var(--accent); }
+body.dragging #viewport::after { content: "Drop your GEDCOM file to open it"; position: absolute; inset: 12px; display: grid; place-items: center; font-size: 22px; font-weight: 600; color: var(--accent); background: color-mix(in srgb, var(--panel) 88%, transparent); border: 3px dashed var(--accent); border-radius: 18px; z-index: 5; }
+
+#toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 20px); background: #22272e; color: #fff; padding: 10px 18px; border-radius: 10px; box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: all .22s; max-width: min(90vw, 560px); z-index: 20; }
+#toast.show { opacity: 1; transform: translate(-50%, 0); }
+#toast.err { background: #8f1d12; }
+
+@media (max-width: 900px) {
+  body { overflow: auto; }
+  #app { grid-template-columns: 1fr; grid-template-rows: 54px auto 70vh; height: auto; }
+  #panel { max-height: 55vh; border-right: 0; border-bottom: 1px solid var(--line); }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="23" width="8" height="6" rx="1.5"/><rect x="3" y="3" width="8" height="6" rx="1.5"/><rect x="21" y="3" width="8" height="6" rx="1.5"/><rect x="3" y="13" width="8" height="1" opacity="0"/><path d="M7 9v3h18V9M16 12v11"/></svg>
+      <span>Family Tree PDF Maker <small>GEDCOM &rarr; ancestor chart</small></span>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn" id="btnSample" type="button">Try sample</button>
+    <button class="btn" id="btnOpen" type="button">Open GEDCOM&hellip;</button>
+    <button class="btn primary" id="btnPdf" type="button" disabled>Export PDF</button>
+  </header>
+
+  <aside id="panel" aria-label="Settings"></aside>
+
+  <main id="stage">
+    <div id="toolbar">
+      <div class="zoomgrp" role="group" aria-label="Zoom">
+        <button type="button" id="zOut" title="Zoom out" aria-label="Zoom out">&minus;</button>
+        <span class="z" id="zLabel">Fit</span>
+        <button type="button" id="zIn" title="Zoom in" aria-label="Zoom in">+</button>
+        <button type="button" id="zFit" title="Fit whole chart in view">Fit</button>
+        <button type="button" id="zFitH" title="Make the chart as tall as the window and scroll sideways (good for wide banners)">Fit height</button>
+        <button type="button" id="z100" title="Actual size on screen (96 dpi)">100%</button>
+      </div>
+      <div class="info" id="info">Open a GEDCOM file to begin.</div>
+      <button class="btn small" id="btnSvg" type="button" disabled title="Download the chart as an SVG image">SVG</button>
+    </div>
+    <div id="viewport">
+      <div id="pageHost" hidden></div>
+      <div id="empty">
+        <div class="dropcard">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="23" width="8" height="6" rx="1.5"/><rect x="3" y="3" width="8" height="6" rx="1.5"/><rect x="21" y="3" width="8" height="6" rx="1.5"/><path d="M7 9v3h18V9M16 12v11"/></svg>
+          <h2>Turn a GEDCOM file into a family tree PDF</h2>
+          <p>Drop a <b>.ged</b> file anywhere on this window, or choose one. Then pick the person whose ancestors you want to chart. Nothing is uploaded &mdash; everything runs on your computer.</p>
+          <div class="btns">
+            <button class="btn primary" id="btnOpen2" type="button">Choose GEDCOM file&hellip;</button>
+            <button class="btn" id="btnSample2" type="button">Try the sample tree</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="fileGed" accept=".ged,.gedcom,.txt,text/plain" hidden>
+<input type="file" id="fileFont" accept=".ttf,.otf,.woff,font/ttf,font/otf,font/woff" hidden>
+<input type="file" id="fileSettings" accept=".json,application/json" hidden>
+
+<script type="application/json" id="font-manifest">/*{{FONT_MANIFEST}}*/</script>
+<script type="application/json" id="font-data">/*{{FONT_DATA}}*/</script>
+<script type="text/plain" id="sample-ged">/*{{SAMPLE}}*/</script>
+<script type="text/plain" id="license-text">/*{{LICENSES}}*/</script>
+<script>/*{{PDFLIB}}*/</script>
+<script>/*{{FONTKIT}}*/</script>
+<script>/*{{CORE}}*/</script>
+<script>/*{{UI}}*/</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+[
+ {
+  "id": "playfair",
+  "label": "Playfair Display",
+  "category": "Serif",
+  "styles": {
+   "regular": "playfair-r",
+   "bold": "playfair-b",
+   "italic": "playfair-i"
+  }
+ },
+ {
+  "id": "cormorant",
+  "label": "Cormorant Garamond",
+  "category": "Serif",
+  "styles": {
+   "regular": "cormorant-r",
+   "bold": "cormorant-b",
+   "italic": "cormorant-i"
+  }
+ },
+ {
+  "id": "ebgaramond",
+  "label": "EB Garamond",
+  "category": "Serif",
+  "styles": {
+   "regular": "ebgaramond-r",
+   "bold": "ebgaramond-b",
+   "italic": "ebgaramond-i"
+  }
+ },
+ {
+  "id": "baskerville",
+  "label": "Libre Baskerville",
+  "category": "Serif",
+  "styles": {
+   "regular": "baskerville-r",
+   "bold": "baskerville-b",
+   "italic": "baskerville-i"
+  }
+ },
+ {
+  "id": "lora",
+  "label": "Lora",
+  "category": "Serif",
+  "styles": {
+   "regular": "lora-r",
+   "bold": "lora-b",
+   "italic": "lora-i"
+  }
+ },
+ {
+  "id": "robotoslab",
+  "label": "Roboto Slab",
+  "category": "Slab",
+  "styles": {
+   "regular": "robotoslab-r",
+   "bold": "robotoslab-b"
+  }
+ },
+ {
+  "id": "cinzel",
+  "label": "Cinzel",
+  "category": "Display",
+  "styles": {
+   "regular": "cinzel-r",
+   "bold": "cinzel-b"
+  }
+ },
+ {
+  "id": "montserrat",
+  "label": "Montserrat",
+  "category": "Sans-serif",
+  "styles": {
+   "regular": "montserrat-r",
+   "bold": "montserrat-b",
+   "italic": "montserrat-i"
+  }
+ },
+ {
+  "id": "lato",
+  "label": "Lato",
+  "category": "Sans-serif",
+  "styles": {
+   "regular": "lato-r",
+   "bold": "lato-b",
+   "italic": "lato-i"
+  }
+ },
+ {
+  "id": "raleway",
+  "label": "Raleway",
+  "category": "Sans-serif",
+  "styles": {
+   "regular": "raleway-r",
+   "bold": "raleway-b",
+   "italic": "raleway-i"
+  }
+ },
+ {
+  "id": "josefin",
+  "label": "Josefin Sans",
+  "category": "Sans-serif",
+  "styles": {
+   "regular": "josefin-r",
+   "bold": "josefin-b"
+  }
+ },
+ {
+  "id": "dancing",
+  "label": "Dancing Script",
+  "category": "Script",
+  "styles": {
+   "regular": "dancing-r",
+   "bold": "dancing-b"
+  }
+ },
+ {
+  "id": "greatvibes",
+  "label": "Great Vibes",
+  "category": "Script",
+  "styles": {
+   "regular": "greatvibes-r"
+  }
+ },
+ {
+  "id": "caveat",
+  "label": "Caveat",
+  "category": "Handwriting",
+  "styles": {
+   "regular": "caveat-r",
+   "bold": "caveat-b"
+  }
+ },
+ {
+  "id": "specialelite",
+  "label": "Special Elite",
+  "category": "Typewriter",
+  "styles": {
+   "regular": "specialelite-r"
+  }
+ }
+]
