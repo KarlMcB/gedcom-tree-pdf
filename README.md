@@ -2,7 +2,9 @@
 
 Turn a GEDCOM (`.ged`) file into a printable ancestor chart PDF.
 
-**To use it:** [download `Family-Tree-PDF-Maker.html`](https://github.com/KarlMcB/gedcom-tree-pdf/raw/main/Family-Tree-PDF-Maker.html) (right-click → Save link as…) and double-click it. It is one self-contained file. It needs no install, no internet connection and no server, and your family data never leaves your computer.
+**Try it now:** [karlmcb.github.io/gedcom-tree-pdf](https://karlmcb.github.io/gedcom-tree-pdf/). The page is just a copy of the file below. Your GEDCOM is read and drawn inside your browser and is never uploaded.
+
+**Or keep a copy:** [download `Family-Tree-PDF-Maker.html`](https://github.com/KarlMcB/gedcom-tree-pdf/raw/main/Family-Tree-PDF-Maker.html) (right-click → Save link as…) and double-click it. It is one self-contained file. It needs no install, no internet connection and no server, and your family data never leaves your computer.
 
 1. Click **Open GEDCOM…** (or drag a `.ged` file onto the page). **Try sample** loads a fictional family so you can explore first.
 2. Pick the person the tree starts from. The list is searchable. You can also double-click any box in the preview to re-root the chart on that person.
